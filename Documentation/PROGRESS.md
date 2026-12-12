@@ -5,16 +5,17 @@
 - Inspected the local project. The `Arduino/`, `RaspberryPi/`, and `Documentation/` directories were empty at intake.
 - Initialized [development instructions](../AGENTS.md) and the six project reference documents.
 - Recorded the project objective, owner-supplied hardware list, and Arduino IDE as the development environment.
-
 - Updated the [inventory](HARDWARE.md), [wiring and master pin map](WIRING.md), [architecture](PROJECT_OVERVIEW.md), and development rules from the owner's hardware and wiring baseline.
 
 ## Installation and verification status
 
-The owner reports previously tested Arduino and Raspberry Pi code will follow. Revisions, test conditions, results, and the exact features covered are `UNCONFIRMED`. No compilation, electrical check, or physical test was performed during either documentation task. No software was installed, firmware generated or uploaded, wiring changed, or hardware activated.
+The [Arduino CLI workflow](DEVELOPMENT_ENVIRONMENT.md) compiled the unchanged six-sensor ToF diagnostic twice for the Mega 2560. See [MEGA-001](TEST_LOG.md#mega-001) for warnings and memory usage. No firmware was uploaded or hardware activated.
+
+The saved `Movement_Baseline.ino` contains no movement algorithm. The owner reports no saved sources for other individual hardware tests. Earlier results, test conditions, and coverage remain `UNCONFIRMED`.
 
 | Subsystem | Evidence supplied | Pending verification |
 | --- | --- | --- |
-| Six GY-530 ToF sensors | Physically installed. Positions, shutdown pins, and target addresses documented | XSHUT voltages, address assignment on startup, position mapping, ranging |
+| Six GY-530 ToF sensors | Physically installed. Diagnostic compiles | D30/D31 physical sides `UNCONFIRMED`, XSHUT voltages, startup addressing, ranging |
 | OAK-D | In use for evidence detection development | Camera connection, processing pipeline, detection and capture results |
 | Drive | Four JGB37-520 motors, Hall encoders, and two A4950 modules documented | Module identity and ratings, interrupt handling, direction, counts, speed, PID, PWM and timers |
 | Environmental sensors and IMU | MQ-2, GY-906 and GY-521 connections documented | MQ-2 DO, calibration, hazard thresholds, IMU orientation and offsets, actual readings |
@@ -28,7 +29,7 @@ Where only documentation is reported, installation status remains `UNCONFIRMED`.
 
 ## Open integration risks and next steps
 
-- [ ] Review the previously tested sources and preserve the working baseline. Compare pin constants with the wiring record and capture dependencies in [LIBRARIES.md](LIBRARIES.md).
+- [ ] Review the separate movement source if it becomes available. Compare pin constants with the wiring record and capture dependencies in [LIBRARIES.md](LIBRARIES.md).
 - [ ] Resolve the [wiring review](WIRING.md#integration-checks) items. Prioritize mixed-voltage I2C and XSHUT, power capacity, and startup behavior on D13 and the servo driver. Keep Serial1 unavailable while D18 and D19 serve encoders.
 - [ ] Verify the exact A4950 boards, encoder interrupts, PWM and timer use, PCA9685 group addresses, and remaining calibration details. Obtain approval before uploading or activating hardware.
 - [ ] Confirm inter-controller communication and evidence workflow requirements before integration. Track build, software, electrical, and physical results separately.

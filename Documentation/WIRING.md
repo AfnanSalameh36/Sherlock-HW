@@ -34,8 +34,8 @@ Mega D and A numbers are Arduino pin labels. Raspberry Pi GPIO numbers use BCM n
 | D27 | Front Center ToF XSHUT |
 | D28 | Front Left ToF XSHUT |
 | D29 | Rear ToF XSHUT |
-| D30 | Side Left ToF XSHUT |
-| D31 | Side Right ToF XSHUT |
+| D30 | Side Left ToF XSHUT per wiring record. Physical side `UNCONFIRMED` |
+| D31 | Side Right ToF XSHUT per wiring record. Physical side `UNCONFIRMED` |
 | D32-D53 | Unassigned in current documentation |
 | A0 | MQ-2 analog output |
 | A1-A15 | Unassigned in current documentation |
@@ -81,6 +81,8 @@ Every device in the next table uses Mega D20 for SDA, D21 for SCL, and common GN
 **MQ-2** uses regulated 5 V on VCC, common GND, and AO to Mega A0. DO is `UNCONFIRMED`.
 
 ### Installed ToF sensors
+
+**D30/D31 physical orientation is `UNCONFIRMED`.** The table retains the owner's assignments. [Movement_Baseline.ino](../Arduino/Movement_Baseline/Movement_Baseline.ino) labels D30/0x34 as SIDE RIGHT and D31/0x35 as SIDE LEFT. Neither the labels nor a successful build establish the physical sides. Verify each position against its XSHUT line and assigned address with owner approval before relying on these labels for navigation. No pins, addresses, or wiring have changed.
 
 | Sensor | XSHUT Pin | Assigned 7-bit I2C Address |
 |---|---|---|

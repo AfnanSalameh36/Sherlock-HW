@@ -32,6 +32,9 @@ Before proposing or implementing changes that affect hardware resources, check [
 
 ## After making changes
 
+- After future Arduino firmware changes, compile each affected sketch from the repository root using `pwsh -NoProfile -File .\Tools\Compile-Arduino.ps1 -SketchPath <main.ino>`. Follow [DEVELOPMENT_ENVIRONMENT.md](Documentation/DEVELOPMENT_ENVIRONMENT.md) for setup and sandbox troubleshooting. Request approval if execution outside the sandbox is required.
+- Check the exit code and retained compiler log. Record the target, versions, warnings or errors, flash and SRAM use when available, and any unresolved issues in [TEST_LOG.md](Documentation/TEST_LOG.md). A successful build grants no permission to upload or activate hardware.
+
 - Keep documentation synchronized with confirmed changes. Update the overview, hardware, wiring, and library records as applicable. Record the current state and remaining work in [PROGRESS.md](Documentation/PROGRESS.md).
 - Log test outcomes in [TEST_LOG.md](Documentation/TEST_LOG.md), including failures and limitations. Distinguish compilation, software tests, firmware uploads, electrical checks, and physical hardware tests. Never infer a hardware pass from a build or upload.
 - Report what changed, what was verified, and what remains `UNCONFIRMED`.
