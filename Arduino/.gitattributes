@@ -1,4 +1,5 @@
 # Preserve the supplied LF bytes on checkout, including on Windows with autocrlf.
 Movement_Baseline/Movement_Baseline.ino text eol=lf
+Movement_Development/Sherlock_V4_7_2_A/Sherlock_V4_7_2_A.ino text eol=lf
 Diagnostics/ToF_6_Initial_Diagnostic/ToF_6_Initial_Diagnostic.ino text eol=lf
 Diagnostics/ToF_6_Validated_Test/ToF_6_Validated_Test.ino text eol=lf

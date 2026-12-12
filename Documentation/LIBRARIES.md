@@ -33,6 +33,10 @@ The IDE, sketchbook, and AVR core provide 22 libraries reported by `arduino-cli 
 
 V4.7.1 uses Pololu continuous ranging and reads MPU6050 registers directly through Wire. No separate IMU, encoder or motor library was required for this build. The diagnostic sketches use Adafruit single measurements. Preserve their distinct APIs, status conventions and timing. The ESP32 core 3.3.12 and its platform-specific libraries are outside the Mega target.
 
+## V4.7.2-A, 2026-12-13
+
+[MEGA-003](TEST_LOG.md#mega-003) used the same Pololu VL53L0X 1.3.1 and AVR Wire 1.0 as V4.7.1. AVR Boards 1.8.8 exposes `setWireTimeout`, `getWireTimeoutFlag` and `clearWireTimeoutFlag` directly without defining `WIRE_HAS_TIMEOUT`. The candidate requires these APIs at compile time. No new dependency was installed.
+
 ## Remaining dependencies
 
 - Any additional requirements for future six-sensor movement, drawer, arm, environmental sensing and inter-controller communication are `UNCONFIRMED`.

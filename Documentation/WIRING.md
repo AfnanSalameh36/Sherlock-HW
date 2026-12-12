@@ -86,6 +86,8 @@ Every device in the next table uses Mega D20 for SDA, D21 for SCL, and common GN
 
 [V4.7.1](../Arduino/Movement_Baseline/Movement_Baseline.ino) only initializes D26–D29 at 0x30–0x33. It leaves both side XSHUT lines unmanaged, so the additional sensors could interfere at the default address 0x29. Preserve the baseline for comparison only. Do not upload it unchanged to the six-sensor assembly.
 
+[V4.7.2-A](../Arduino/Movement_Development/README.md) uses **Side A** for D30/0x34 and **Side B** for D31/0x35. The table below preserves the owner's original wiring labels. Physical left/right remains `UNCONFIRMED`. No pins or connections changed.
+
 | Sensor | XSHUT Pin | Assigned 7-bit I2C Address |
 |---|---|---|
 | Front Right | D26 | 0x30 |

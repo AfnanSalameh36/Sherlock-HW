@@ -2,7 +2,7 @@
 
 ## Mission and development priorities, 2026-12-13
 
-Recorded the owner's [investigation mission](PROJECT_OVERVIEW.md#investigation-mission) and [navigation memory requirements](PROJECT_OVERVIEW.md#navigation-memory-and-recovery). The movement review is complete. Implementation requires separate approval.
+Recorded the owner's [investigation mission](PROJECT_OVERVIEW.md#investigation-mission) and [navigation memory requirements](PROJECT_OVERVIEW.md#navigation-memory-and-recovery). The movement review is complete. The owner approved V4.7.2-A for stationary acquisition and timing only.
 
 1. **Local movement and recovery.** Preserve V4.7.1. It initializes four ToFs, uses relative turns, and stores only the most recent failed action in `lastFailed`. It can return to the original blocked heading or retry a failed direction. Six-sensor movement and independent memory of both failed directions remain unimplemented. The current supervised reverse policy permits a missing rear return, which cannot establish clearance. These gaps require review before implementation and physical validation.
 2. **Navigation and exploration.** Once local movement, sensing, avoidance, and recovery are sufficiently reliable, proceed to Mega–Pi integration. The Pi will manage the map, routes, exploration history, evidence locations, and mission progress. Use RGB perception for camera-assisted navigation without assuming metric stereo depth.
@@ -22,7 +22,7 @@ The [Arduino CLI workflow](DEVELOPMENT_ENVIRONMENT.md) compiled all three preser
 | Location under Arduino | Purpose and status |
 | --- | --- |
 | [Movement_Baseline](../Arduino/Movement_Baseline/Movement_Baseline.ino) | Selected V4.7.1, copied unchanged from the handoff. Four ToFs, motors disabled in source. Historical movement trials were partial. Six-sensor movement has not been validated. |
-| [Movement_Development](../Arduino/Movement_Development/README.md) | Reserved for approved incremental changes. README only. No V4.7.2 implementation. |
+| [Movement_Development](../Arduino/Movement_Development/README.md) | V4.7.2-A compiled at 50 kHz with six continuous ToFs and MPU6050 sampling. No motion commands. [MEGA-003](TEST_LOG.md#mega-003) records the build and software checks. Physical results are `UNCONFIRMED`. |
 | [ToF_6_Initial_Diagnostic](../Arduino/Diagnostics/ToF_6_Initial_Diagnostic/ToF_6_Initial_Diagnostic.ino) | Original diagnostic formerly at the baseline path. [MEGA-001](TEST_LOG.md#mega-001) covers its earlier builds. No physical pass established for these exact bytes. |
 | [ToF_6_Validated_Test](../Arduino/Diagnostics/ToF_6_Validated_Test/ToF_6_Validated_Test.ino) | Handoff transcription matches the [historically successful configuration](TEST_LOG.md#tof-handoff). Its exact binary and long-run behavior are `UNCONFIRMED`. |
 
@@ -40,11 +40,11 @@ Keep `Sherlock_Codex_Handoff/` unchanged. The archive holds superseded V4.6 and 
 | Mega–Pi communication | Disconnected and unimplemented | Approved interface, protocol, baud rate if applicable, and integration tests |
 | Magnifying-glass lighting | Planned, disconnected, no pin assigned | Actual wiring before control work |
 
-Where only documentation is reported, installation status remains `UNCONFIRMED`. The mission update records requirements and owner-reported camera status. No new build or physical test was performed. See [TEST_LOG.md](TEST_LOG.md) for prior evidence.
+Where only documentation is reported, installation status remains `UNCONFIRMED`. See [TEST_LOG.md](TEST_LOG.md) for build results and prior evidence. No new physical test was performed.
 
 ## Open integration risks and next steps
 
-- [ ] Obtain owner approval before implementing any movement changes. Preserve V4.7.1, its PI settings, and both diagnostic references. The blocking diagnostic loop is unsuitable for movement.
+- [ ] After separate upload and activation approvals, run the [stationary characterization](../Arduino/Movement_Development/README.md#stationary-characterization). Record timing, acquisition errors and physical D30/D31 identification. Review successful results with the owner before requesting V4.7.2-B approval. Preserve V4.7.1 and both diagnostic references.
 - [ ] Resolve the [wiring review](WIRING.md#integration-checks) items. Prioritize mixed-voltage I2C and XSHUT, power capacity, and startup behavior on D13 and the servo driver. Keep Serial1 unavailable while D18 and D19 serve encoders.
 - [ ] Verify the exact A4950 boards, encoder interrupts, PWM and timer use, PCA9685 group addresses, and remaining calibration details. Obtain approval before uploading or activating hardware.
 - [ ] Confirm inter-controller communication and evidence workflow requirements before integration. Track build, software, electrical, and physical results separately.

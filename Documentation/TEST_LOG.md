@@ -82,6 +82,36 @@ Percentages are CLI output. All builds produced four unused-parameter warnings i
 | Initial diagnostic matches the previous baseline path at Git revision `8358728` | `6e4a7896dc203029f0fcb57c52f4cf3f547ff50dba1dbd787d6381d8e02cca13` | `ToF_6_Initial_Diagnostic-20261212-235230-0772163.log` |
 | Validated configuration matches the handoff transcription | `6e9ce09db94397330ea7a5a570c63d3a96053a476a64fc6d661023fbed00179d` | `ToF_6_Validated_Test-20261212-235236-6331178.log` |
 
+## MEGA-003
+
+**2026-12-13 · V4.7.2-A stationary candidate · Compilation and software checks passed.** No upload, serial session, hardware activation, physical timing measurement or fault injection. See the [candidate and stationary procedure](../Arduino/Movement_Development/README.md).
+
+| Item | Observed result |
+| --- | --- |
+| Source | [Sherlock_V4_7_2_A.ino](../Arduino/Movement_Development/Sherlock_V4_7_2_A/Sherlock_V4_7_2_A.ino), SHA-256 `964ff843b308f0ae14d09a2d168ecbb8a61729a03a2d3aca77471fadb6861d7c` |
+| Build | [Compile-Arduino.ps1](../Tools/Compile-Arduino.ps1) outside the sandbox with approval, `arduino:avr:mega:cpu=atmega2560`, 50 kHz selection, exit 0. Local log `Build/Arduino/Sherlock_V4_7_2_A-20261213-003749-6858698.log` |
+| Toolchain | Arduino CLI 1.5.1, AVR Boards 1.8.8, AVR GCC 7.3.0, Wire 1.0, Pololu VL53L0X 1.3.1. No missing dependencies |
+| Flash and SRAM | Flash 18,872 / 253,952 B (7%). Globals 1,110 / 8,192 B (13%). 7,082 B left for stack and other runtime use. Peak usage `UNCONFIRMED` |
+| Diagnostics | Zero errors. Four unused `tag` parameter warnings from AVR core `new.cpp` lines 59, 68, 103 and 106. None in the sketch or sensor library |
+
+### Source and binary review
+
+- Reviewed the complete diff against V4.7.1. Drive, signs, pin definitions for motors and encoders, speed, geometry, gains, limits, odometry, heading controller, PI and recovery functions match the baseline. The loop omits movement and planning, and the serial command parser is absent. The disabled PI branch still writes zero. AVR symbol and disassembly inspection found low drive writes and no linked `analogWrite` symbol.
+- Compared the baseline and candidate range classification expressions in software across all 16 raw statuses and 65,536 possible distances. All 1,048,576 combinations agreed. This checks classification logic only.
+- Installed Wire sources expose timeout functions without the feature macro. AVR `twi.c` checks busy, repeated-start, read, write and STOP waits. Disassembly shows `twi_timeout_us=10000`, reset enabled and TWBR 152 for 50 kHz at 16 MHz. Each wait has its own bound. A transaction sequence can exceed 10 ms. Pololu startup polling uses a separate 200 ms timeout. Its internal transfers expose only the last write status and a sticky Wire flag, so multiple timeouts within one library call can count once and intermediate errors may go undetected.
+- D26–D31 use GPIO. No changes to D4–D11 drive channels, D2/D3/D18/D19 encoder interrupts, D22–D25 secondary inputs or timer allocation. The six assigned addresses are distinct from the documented MPU6050, MLX90614 and PCA9685 addresses on D20/D21. Actual responders, group addresses, mixed-voltage pull-ups including AVR Wire, XSHUT compatibility and safe reset behavior remain `UNCONFIRMED`.
+
+### Four-channel loop review
+
+| V4.7.1 lines | Decision for this candidate |
+| --- | --- |
+| 70, 92–94, 171, 191 motor setup | Keep four wheels in zeroDrive, still, both IK loops, both encoder loops, PI and drive setup. The PWM print loop at 196 is replaced by stationary telemetry. |
+| 81–82, 191 XSHUT, 195 failure shutdown | Handle all six in shutdown, sequential release, addressing, continuous start, round-robin polling and failure shutdown. |
+| 84, 88, 108, 113, 115 | Keep healthy, permitted, changed, remember and blocked on the original front trio and rear. The minimum remains front-only. Side channels have no decision role. |
+| 89, 172, 181 | Replace both sensor reports with six-channel telemetry. The command-only recalibration reset loop is absent along with command input. |
+
+Actual rates, cross-talk, stability, fault behavior, D30/D31 physical orientation and loaded PI timing remain `UNCONFIRMED`. The 100 kHz option was not built or tested. Stationary results and owner approval are pending before V4.7.2-B.
+
 ## Recording results
 
 Append a dated entry for each activity. Identify owner-reported results and direct observations separately. Use `UNCONFIRMED` for missing details. Keep earlier entries when recording a retest.

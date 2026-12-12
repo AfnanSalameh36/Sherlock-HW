@@ -6,6 +6,7 @@ From the Sherlock repository root on Windows, run the [PowerShell script](../Too
 
 ```powershell
 pwsh -NoProfile -File .\Tools\Compile-Arduino.ps1 -SketchPath .\Arduino\Movement_Baseline\Movement_Baseline.ino
+pwsh -NoProfile -File .\Tools\Compile-Arduino.ps1 -SketchPath .\Arduino\Movement_Development\Sherlock_V4_7_2_A\Sherlock_V4_7_2_A.ino
 pwsh -NoProfile -File .\Tools\Compile-Arduino.ps1 -SketchPath .\Arduino\Diagnostics\ToF_6_Initial_Diagnostic\ToF_6_Initial_Diagnostic.ino
 pwsh -NoProfile -File .\Tools\Compile-Arduino.ps1 -SketchPath .\Arduino\Diagnostics\ToF_6_Validated_Test\ToF_6_Validated_Test.ino
 ```
