@@ -1,0 +1,43 @@
+# Local credentials and per-device settings
+.env
+.env.*
+!.env.example
+arduino_secrets.h
+secrets.h
+secrets.json
+credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Arduino and PlatformIO build products
+Arduino/**/build/
+.pio/
+*.elf
+*.hex
+*.eep
+*.o
+*.map
+
+# Raspberry Pi Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Local captures and runtime logs
+/RaspberryPi/captures/
+/RaspberryPi/logs/
+*.log
+
+# Local editor and OS files
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
