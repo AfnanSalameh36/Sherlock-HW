@@ -8,11 +8,11 @@ The owner supplied this baseline on 2026-12-12. Specifications and settings belo
 | --- | --- |
 | Arduino Mega 2560 | Low-level control, developed with Arduino IDE |
 | Raspberry Pi 4 Model B | 4 GB RAM, high-level processing, vision, logging, and application communication |
-| OAK-D camera | In use for evidence detection development |
+| OAK-D camera | RGB perception available for evidence detection development. Stereo depth unavailable because `CAM_C` is not detected (owner report, 2026-12-13). |
 | DS3231 | Real-time clock on Raspberry Pi I2C |
 | GC9A01 | Round 1.28-inch TFT, 240 × 240 pixels, SPI, 180° orientation |
 
-Board revisions, controller power paths, OAK-D variant, camera interface, and camera power requirements are `UNCONFIRMED`.
+The cause of the `CAM_C` detection failure is `UNCONFIRMED`. Do not assume metric stereo depth is available. Board revisions, controller power paths, OAK-D variant, camera interface, and camera power requirements are `UNCONFIRMED`.
 
 ## Drive and sensing
 

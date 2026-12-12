@@ -2,6 +2,23 @@
 
 These rules apply throughout the Sherlock project, including `Arduino/`, `RaspberryPi/`, and `Documentation/`.
 
+## Mission and architecture
+
+Use the [full investigation mission](Documentation/PROJECT_OVERVIEW.md#investigation-mission) to guide design decisions. These are development objectives. Implement new features only after separate owner approval.
+
+- Sherlock must enter and explore indoor spaces autonomously, avoid obstacles, choose alternative routes, assess environmental hazards, and produce a final investigation report.
+- Use AI and OAK-D imagery to detect trained evidence classes. Approach detected evidence and document it with images, timestamps, and estimated locations. Collect only designated lightweight simulated objects with the arm, open the evidence drawer, deposit them, and resume exploration.
+- Keep motor control, encoder processing, local obstacle avoidance, and immediate safety on the Arduino Mega. Use the six ToF sensors for local detection and clearance, and the IMU and encoders for motion and pose estimates.
+- Keep high-level navigation, mapping, exploration memory, mission management, and evidence logging on the Raspberry Pi. Use OAK-D for visual perception, evidence detection, and camera-assisted navigation. RGB is available. **Stereo depth is unavailable because `CAM_C` is not detected.** Do not assume metric stereo depth for navigation, evidence approach, or location estimates.
+
+## Navigation and recovery requirements
+
+- During one obstacle encounter, remember which directions failed for insufficient clearance. Reverse only when necessary and rear clearance permits it. Evaluate alternatives against the original blocked heading. A turn that merely cancels the previous turn does not count as exploring a different route.
+- Do not alternate between failed choices. If both sides fail, reassess for a different safe maneuver or stop safely. A missing rear return alone does not establish clearance.
+- Keep this short-term recovery memory separate from the Pi's long-term record of visited areas, unexplored regions, obstacles, failed routes, and evidence locations. Prioritize unexplored areas and minimize redundant searches. Allow revisits for transit, backtracking, or reaching unexplored regions.
+- Develop incrementally from V4.7.1. Once movement, sensor acquisition, local avoidance, and recovery are sufficiently reliable, proceed to Pi integration, mapping, and camera-assisted navigation. Avoid unnecessary restrictions or complexity. Do not try to solve every navigation scenario with ToF sensors alone.
+- Preserve working behavior and Git history. Keep approved changes focused, compile each approved firmware version, and track physical validation separately from build results.
+
 ## Movement firmware and evidence
 
 - Preserve [V4.7.1](Arduino/Movement_Baseline/Movement_Baseline.ino) byte-for-byte as the selected four-ToF movement baseline. It has `ENABLE_MOTORS=false` and omits both installed side sensors. Do not upload this four-sensor baseline to the six-sensor assembly.

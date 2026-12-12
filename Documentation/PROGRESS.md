@@ -1,5 +1,13 @@
 # Project progress
 
+## Mission and development priorities, 2026-12-13
+
+Recorded the owner's [investigation mission](PROJECT_OVERVIEW.md#investigation-mission) and [navigation memory requirements](PROJECT_OVERVIEW.md#navigation-memory-and-recovery). The movement review is complete. Implementation requires separate approval.
+
+1. **Local movement and recovery.** Preserve V4.7.1. It initializes four ToFs, uses relative turns, and stores only the most recent failed action in `lastFailed`. It can return to the original blocked heading or retry a failed direction. Six-sensor movement and independent memory of both failed directions remain unimplemented. The current supervised reverse policy permits a missing rear return, which cannot establish clearance. These gaps require review before implementation and physical validation.
+2. **Navigation and exploration.** Once local movement, sensing, avoidance, and recovery are sufficiently reliable, proceed to Mega–Pi integration. The Pi will manage the map, routes, exploration history, evidence locations, and mission progress. Use RGB perception for camera-assisted navigation without assuming metric stereo depth.
+3. **Investigation workflow.** End-to-end detection, evidence approach, image and location logging with timestamps, simulated object collection, drawer deposit, resumed exploration, hazard assessment, and final reporting remain unverified.
+
 ## Completed on 2026-12-12
 
 - Inspected the local project. The `Arduino/`, `RaspberryPi/`, and `Documentation/` directories were empty at intake.
@@ -23,7 +31,7 @@ Keep `Sherlock_Codex_Handoff/` unchanged. The archive holds superseded V4.6 and 
 | Subsystem | Evidence supplied | Pending verification |
 | --- | --- | --- |
 | Six GY-530 ToF sensors | Physically installed. Historical standalone test reported six ready | D30/D31 physical sides `UNCONFIRMED`, XSHUT voltages, repeatability, integration |
-| OAK-D | In use for evidence detection development | Camera connection, processing pipeline, detection and capture results |
+| OAK-D | Owner reports RGB available. Stereo depth unavailable because `CAM_C` is not detected | Cause of missing `CAM_C`, connection details, RGB detection and capture results |
 | Drive | Four JGB37-520 motors, Hall encoders, and two A4950 modules documented | Module identity and ratings, interrupt handling, direction, counts, speed, PID, PWM and timers |
 | Environmental sensors and IMU | MQ-2, GY-906 and GY-521 connections documented | MQ-2 DO, calibration, hazard thresholds, IMU orientation and offsets, actual readings |
 | Arm and drawer | Six PCA9685 channels and ZK-5AD channel 1 documented | Servo ratings, startup behavior, movement limits, calibration, actuator direction and timeout |
@@ -32,11 +40,11 @@ Keep `Sherlock_Codex_Handoff/` unchanged. The archive holds superseded V4.6 and 
 | Mega–Pi communication | Disconnected and unimplemented | Approved interface, protocol, baud rate if applicable, and integration tests |
 | Magnifying-glass lighting | Planned, disconnected, no pin assigned | Actual wiring before control work |
 
-Where only documentation is reported, installation status remains `UNCONFIRMED`. Electrical safety and functional test outcomes for all subsystems remain `UNCONFIRMED`. See [TEST_LOG.md](TEST_LOG.md).
+Where only documentation is reported, installation status remains `UNCONFIRMED`. The mission update records requirements and owner-reported camera status. No new build or physical test was performed. See [TEST_LOG.md](TEST_LOG.md) for prior evidence.
 
 ## Open integration risks and next steps
 
-- [ ] Obtain a separate review and approval before movement development. Preserve V4.7.1, its PI settings, and both diagnostic references. The blocking diagnostic loop is unsuitable for movement.
+- [ ] Obtain owner approval before implementing any movement changes. Preserve V4.7.1, its PI settings, and both diagnostic references. The blocking diagnostic loop is unsuitable for movement.
 - [ ] Resolve the [wiring review](WIRING.md#integration-checks) items. Prioritize mixed-voltage I2C and XSHUT, power capacity, and startup behavior on D13 and the servo driver. Keep Serial1 unavailable while D18 and D19 serve encoders.
 - [ ] Verify the exact A4950 boards, encoder interrupts, PWM and timer use, PCA9685 group addresses, and remaining calibration details. Obtain approval before uploading or activating hardware.
 - [ ] Confirm inter-controller communication and evidence workflow requirements before integration. Track build, software, electrical, and physical results separately.
