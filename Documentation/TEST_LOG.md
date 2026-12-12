@@ -25,7 +25,7 @@ No test results were supplied at initialization. Earlier results are `UNCONFIRME
 
 ## MEGA-001
 
-**2026-12-12 · Compilation passed with warnings.** The [six-sensor ToF diagnostic](../Arduino/Movement_Baseline/Movement_Baseline.ino) built twice outside the sandbox. No upload, serial session, electrical measurement, motion, or physical test was performed.
+**2026-12-12 · Compilation passed with warnings.** The [initial six-sensor ToF diagnostic](../Arduino/Diagnostics/ToF_6_Initial_Diagnostic/ToF_6_Initial_Diagnostic.ino) built twice outside the sandbox. It occupied the `Movement_Baseline.ino` path at the time. The logs below predate the V4.7.1 import. No upload, serial session, electrical measurement, motion, or physical test was performed.
 
 | Build input | Recorded value |
 | --- | --- |
@@ -53,6 +53,34 @@ The local logs below are under `Build/Arduino/` and excluded from Git.
 - Zero errors and 50 warnings. Adafruit_VL53L0X produced 35 unused-parameter warnings, nine shift-count overflows, one signed/unsigned comparison, and one possibly uninitialized `PalRangeStatus`. The AVR core's `new.cpp` produced four unused-parameter warnings. None were attributed to the sketch.
 
 Review the library shift and initialization warnings before relying on ranging results. Physical operation and the [D30/D31 side mapping](WIRING.md#installed-tof-sensors) remain `UNCONFIRMED`. This diagnostic contains no drive algorithm.
+
+## ToF handoff
+
+**Historical physical evidence reviewed on 2026-12-12.** The source for these observations is the local `Sherlock_Codex_Handoff/` bundle. No physical test was repeated during repository organization.
+
+- **Initial diagnostic.** The original repository file selects 100 kHz, Adafruit default ranging, 200 ms between normal readings and 2 s between rounds. The historical standard-mode run in `logs/Pasted text(20261210-134056).txt` ended with 12 valid, 345 invalid and 63 errors across 420 attempts. The exact flashed source is `UNCONFIRMED`. Do not assign it a physical pass.
+- **Validated configuration.** Compared `diagnostics/Sherlock_6_ToF_Test/Sherlock_6_ToF_Test.ino` with `diagnostics/README.md` and `DEVELOPMENT_HANDOFF.md` sections 7 and 11. The source sets Wire to 50 kHz, selects Adafruit HIGH_ACCURACY and takes one measurement at a time with 1 s after each reading and another 1 s between rounds. The reported external 3.3 V supply and disconnected motors are historical test conditions. Source inspection cannot establish them.
+- **Reported result.** All six sensors initialized. The supplied summary covers seven rounds and five readings of round eight over about 64 seconds. It reports 44 of 47 valid, three invalid, no I2C errors and no visible resets. This is a validity count, not a distance accuracy measurement. There is no separate final raw capture or five-minute result. The sketch is a later transcription. “Validated” applies only to the reported standalone configuration. Physical validation of these exact bytes, sustained operation and use during movement remain `UNCONFIRMED`.
+- **Side labels.** Both sketches use D26–D31 and addresses 0x30–0x35. They disagree on left and right. [D30/0x34 and D31/0x35 physical sides](WIRING.md#installed-tof-sensors) remain `UNCONFIRMED`.
+- **Movement history.** The V4.7.1 floor log `logs/Pasted text(20261209-113951).txt` reports motors enabled. The selected source has `ENABLE_MOTORS=false`. This historical run does not validate the stored build or demonstrate integrated six-ToF navigation.
+
+## MEGA-002
+
+**2026-12-12 · Repository organization, compile only.** Ran [Compile-Arduino.ps1](../Tools/Compile-Arduino.ps1) separately for each preserved sketch outside the sandbox with approval. Target `arduino:avr:mega:cpu=atmega2560`, Arduino CLI 1.5.1, AVR Boards 1.8.8, AVR GCC 7.3.0, clean builds with all warnings enabled. Each exited 0 with zero errors and no missing dependencies. No upload, serial monitor or hardware activation.
+
+| Sketch | Flash / 253,952 B | Global SRAM / 8,192 B | SRAM remaining | Warnings | CLI libraries |
+| --- | ---: | ---: | ---: | ---: | --- |
+| [V4.7.1](../Arduino/Movement_Baseline/Movement_Baseline.ino) | 27,564 (10%) | 1,837 (22%) | 6,355 B | 4 | Wire 1.0, Pololu VL53L0X 1.3.1 |
+| [Initial diagnostic](../Arduino/Diagnostics/ToF_6_Initial_Diagnostic/ToF_6_Initial_Diagnostic.ino) | 22,716 (8%) | 4,118 (50%) | 4,074 B | 50 | Wire 1.0, Adafruit_VL53L0X 1.2.5 |
+| [Validated configuration](../Arduino/Diagnostics/ToF_6_Validated_Test/ToF_6_Validated_Test.ino) | 21,024 (8%) | 3,614 (44%) | 4,578 B | 50 | Wire 1.0, Adafruit_VL53L0X 1.2.5 |
+
+Percentages are CLI output. All builds produced four unused-parameter warnings in AVR core `new.cpp`. Each diagnostic also produced 46 Adafruit warnings with the same breakdown as MEGA-001, including shift-count and possible uninitialized-value warnings. No sketch warnings were reported. Runtime memory use is `UNCONFIRMED`.
+
+| Source verification | SHA-256 | Local log under `Build/Arduino/` |
+| --- | --- | --- |
+| V4.7.1 matches the original handoff file and published hash | `e64b5c59ba30420007e63fad723ca8bdecff73f82de743f3aed37dfd5c83cebd` | `Movement_Baseline-20261212-235223-9350961.log` |
+| Initial diagnostic matches the previous baseline path at Git revision `8358728` | `6e4a7896dc203029f0fcb57c52f4cf3f547ff50dba1dbd787d6381d8e02cca13` | `ToF_6_Initial_Diagnostic-20261212-235230-0772163.log` |
+| Validated configuration matches the handoff transcription | `6e9ce09db94397330ea7a5a570c63d3a96053a476a64fc6d661023fbed00179d` | `ToF_6_Validated_Test-20261212-235236-6331178.log` |
 
 ## Recording results
 

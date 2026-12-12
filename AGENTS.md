@@ -2,6 +2,14 @@
 
 These rules apply throughout the Sherlock project, including `Arduino/`, `RaspberryPi/`, and `Documentation/`.
 
+## Movement firmware and evidence
+
+- Preserve [V4.7.1](Arduino/Movement_Baseline/Movement_Baseline.ino) byte-for-byte as the selected four-ToF movement baseline. It has `ENABLE_MOTORS=false` and omits both installed side sensors. Do not upload this four-sensor baseline to the six-sensor assembly.
+- Reserve [Movement_Development](Arduino/Movement_Development/README.md) for separately reviewed and approved changes. V4.7.2 is not implemented. After approval, start from a copy of V4.7.1 and make incremental, independently compiled and logged changes. Preserve PI/PID settings, motor behavior, pins, wiring, and sensor configuration unless a change is explicitly approved.
+- Keep [initial](Arduino/Diagnostics/ToF_6_Initial_Diagnostic/ToF_6_Initial_Diagnostic.ino) and [validated-configuration](Arduino/Diagnostics/ToF_6_Validated_Test/ToF_6_Validated_Test.ino) diagnostics separate from movement. The first has build evidence only for these exact bytes. The second is a transcription matching a historical sensor-only test. Never merge their blocking loops into movement firmware. See [test evidence](Documentation/TEST_LOG.md#tof-handoff).
+- D30/0x34 and D31/0x35 physical left/right mapping is `UNCONFIRMED`. Use pin/address identifiers until verified. Never infer sides from conflicting sketch labels.
+- Preserve the complete local `Sherlock_Codex_Handoff/` tree, including logs and failed experiments. V4.6 and V4.7 are superseded, V4.8 and V4.8.1 were rejected, and V4.9 was an unselected alternative. None is a development starting point. Historical proposals do not grant approval.
+
 ## Before making changes
 
 - Read [the project overview](Documentation/PROJECT_OVERVIEW.md) and [current progress](Documentation/PROGRESS.md). Review the relevant hardware, wiring, dependency, and test records for the task.

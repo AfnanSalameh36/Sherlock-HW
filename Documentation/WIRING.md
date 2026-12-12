@@ -82,7 +82,9 @@ Every device in the next table uses Mega D20 for SDA, D21 for SCL, and common GN
 
 ### Installed ToF sensors
 
-**D30/D31 physical orientation is `UNCONFIRMED`.** The table retains the owner's assignments. [Movement_Baseline.ino](../Arduino/Movement_Baseline/Movement_Baseline.ino) labels D30/0x34 as SIDE RIGHT and D31/0x35 as SIDE LEFT. Neither the labels nor a successful build establish the physical sides. Verify each position against its XSHUT line and assigned address with owner approval before relying on these labels for navigation. No pins, addresses, or wiring have changed.
+**D30/D31 physical orientation is `UNCONFIRMED`.** The table retains the owner's documented assignments. The [initial diagnostic](../Arduino/Diagnostics/ToF_6_Initial_Diagnostic/ToF_6_Initial_Diagnostic.ino) labels D30/0x34 right and D31/0x35 left. The [handoff transcription](../Arduino/Diagnostics/ToF_6_Validated_Test/ToF_6_Validated_Test.ino) labels them left and right respectively. Neither naming convention establishes physical orientation. Refer to pin/address pairs until an approved physical check identifies each side.
+
+[V4.7.1](../Arduino/Movement_Baseline/Movement_Baseline.ino) only initializes D26–D29 at 0x30–0x33. It leaves both side XSHUT lines unmanaged, so the additional sensors could interfere at the default address 0x29. Preserve the baseline for comparison only. Do not upload it unchanged to the six-sensor assembly.
 
 | Sensor | XSHUT Pin | Assigned 7-bit I2C Address |
 |---|---|---|

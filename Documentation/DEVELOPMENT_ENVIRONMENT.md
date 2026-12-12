@@ -2,10 +2,12 @@
 
 ## Compile a sketch
 
-From the Sherlock repository root on Windows, run the [PowerShell script](../Tools/Compile-Arduino.ps1) with PowerShell 7.2 or newer. The verified shell was PowerShell 7.7.0.
+From the Sherlock repository root on Windows, run the [PowerShell script](../Tools/Compile-Arduino.ps1) with PowerShell 7.2 or newer. The verified shell was PowerShell 7.7.0. Choose one command for the relevant sketch and check its exit code before running another.
 
 ```powershell
 pwsh -NoProfile -File .\Tools\Compile-Arduino.ps1 -SketchPath .\Arduino\Movement_Baseline\Movement_Baseline.ino
+pwsh -NoProfile -File .\Tools\Compile-Arduino.ps1 -SketchPath .\Arduino\Diagnostics\ToF_6_Initial_Diagnostic\ToF_6_Initial_Diagnostic.ino
+pwsh -NoProfile -File .\Tools\Compile-Arduino.ps1 -SketchPath .\Arduino\Diagnostics\ToF_6_Validated_Test\ToF_6_Validated_Test.ino
 ```
 
 Use the main `.ino` file or its containing sketch folder. The names must match. The script resolves relative paths from the caller's working directory and accepts absolute paths. No Arduino IDE window, USB connection, or serial port is required.
@@ -50,4 +52,7 @@ If the installation changes, compare the CLI's selected core and libraries in th
 
 - The Codex sandbox can redirect `LOCALAPPDATA` to an isolated directory without the installed core. The explicit paths above point the CLI to the existing installation.
 - Even with the correct paths, Windows blocked `avr-g++.exe` inside the sandbox with `Illegal System DLL Relocation` during library discovery. If this recurs, request approval to run the same compile-only command outside the sandbox. The script does not elevate itself. The approved run and repeat both succeeded on this machine.
-- The current [baseline sketch](../Arduino/Movement_Baseline/Movement_Baseline.ino) is a six-sensor ToF diagnostic. Compilation cannot verify the [D30/D31 orientation](WIRING.md#installed-tof-sensors), sensor readings, movement, or electrical safety.
+
+## Identifying older logs
+
+The [baseline path](../Arduino/Movement_Baseline/Movement_Baseline.ino) now holds four-ToF movement V4.7.1. [MEGA-001](TEST_LOG.md#mega-001) used this filename for the initial six-ToF diagnostic before reorganization. Use the [source hashes and build records](TEST_LOG.md#mega-002) to identify each sketch. Compilation cannot verify [D30/D31 orientation](WIRING.md#installed-tof-sensors), sensor readings, movement, or electrical safety.

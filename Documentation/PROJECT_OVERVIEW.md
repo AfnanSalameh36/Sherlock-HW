@@ -29,7 +29,11 @@ Navigation coordination, the approximate location method, evidence data exchange
 
 ## Workspace
 
-- `Arduino/` is the workspace for Arduino development using Arduino IDE.
+- [Movement_Baseline](../Arduino/Movement_Baseline/Movement_Baseline.ino) preserves V4.7.1, the selected four-ToF movement reference. It handles three front sensors and one rear sensor. Six-sensor movement remains unverified.
+- [Movement_Development](../Arduino/Movement_Development/README.md) is reserved for incremental work after separate approval. No V4.7.2 firmware has been created.
+- `Arduino/Diagnostics/` separates the initial six-ToF diagnostic from the transcription of the historically successful configuration. See [test evidence](TEST_LOG.md#tof-handoff) for the limits of that result.
+- `Sherlock_Codex_Handoff/` is a local, untracked reference bundle containing the original sources, history, failed experiments, and logs. Preserve it unchanged. Archived versions are excluded from active development.
+- [Tools/Compile-Arduino.ps1](../Tools/Compile-Arduino.ps1) builds individual sketches with the Arduino IDE toolchain. `Build/Arduino/` retains local logs.
 - `RaspberryPi/` is the workspace for Raspberry Pi software.
 - `Documentation/` contains [hardware specifications](HARDWARE.md), [physical wiring](WIRING.md), [software dependencies](LIBRARIES.md), [progress](PROGRESS.md), and [test evidence](TEST_LOG.md).
 
