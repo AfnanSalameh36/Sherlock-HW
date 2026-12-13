@@ -1,0 +1,66 @@
+Mode: 0 | Auto: OFF | Yaw: -0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.1 cm | LEFT: 60.3 cm | REAR: 17.6 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: -0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.6 cm | LEFT: 58.0 cm | REAR: 17.2 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: -0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.9 cm | LEFT: 58.7 cm | REAR: 17.3 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: -0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.3 cm | LEFT: 59.1 cm | REAR: 17.6 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: -0.00 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 46.3 cm | LEFT: 61.7 cm | REAR: 17.4 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: -0.00 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: 123.7 cm | CENTER: 49.9 cm | LEFT: 60.4 cm | REAR: 17.7 cm | Safety: CLEAR | Rear safety: BLOCKED
+SHERLOCK V4.7 - SUPERVISED CONTINUOUS AUTO
+MOTORS DISABLED
+SHERLOCK V4.7 - SUPERVISED CONTINUOUS AUTO
+MOTORS DISABLED
+RIGHT READY
+CENTER READY
+LEFT READY
+REAR READY
+CALIBRATING - KEEP STILL
+IMU READY
+READY: AUTO, PAUSE, S, RESUME, F cm, A deg, T, D, C, Z
+Mode: 0 | Auto: OFF | Yaw: 0.00 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: STALE | LEFT: STALE | REAR: STALE | Safety: SENSOR ERROR | Rear safety: UNKNOWN
+Mode: 0 | Auto: OFF | Yaw: 0.00 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 44.5 cm | LEFT: 60.9 cm | REAR: 17.5 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.00 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.1 cm | LEFT: 58.7 cm | REAR: 17.9 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 44.4 cm | LEFT: 59.6 cm | REAR: 17.8 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 44.3 cm | LEFT: 58.9 cm | REAR: 18.0 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.00 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: 72.7 cm | CENTER: 46.1 cm | LEFT: 60.4 cm | REAR: 17.7 cm | Safety: CLEAR | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: 100.8 cm | CENTER: 52.3 cm | LEFT: 60.1 cm | REAR: 17.3 cm | Safety: CLEAR | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: 122.0 cm | CENTER: 49.2 cm | LEFT: 59.1 cm | REAR: 17.4 cm | Safety: CLEAR | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 47.3 cm | LEFT: 59.0 cm | REAR: 17.6 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 47.3 cm | LEFT: 59.5 cm | REAR: 17.6 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 46.1 cm | LEFT: 59.7 cm | REAR: 18.0 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.3 cm | LEFT: 60.3 cm | REAR: 17.2 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.0 cm | LEFT: 58.4 cm | REAR: 17.3 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.02 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 46.6 cm | LEFT: 59.4 cm | REAR: 17.4 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.02 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.6 cm | LEFT: 59.5 cm | REAR: 17.4 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.02 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.4 cm | LEFT: 58.9 cm | REAR: 17.8 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.02 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 46.1 cm | LEFT: 59.3 cm | REAR: 17.8 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.02 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.5 cm | LEFT: 60.5 cm | REAR: 17.7 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.02 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.0 cm | LEFT: 57.8 cm | REAR: 17.8 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 46.4 cm | LEFT: 59.3 cm | REAR: 17.3 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 46.3 cm | LEFT: 60.5 cm | REAR: 17.4 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 46.8 cm | LEFT: 57.2 cm | REAR: 17.7 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.6 cm | LEFT: 58.4 cm | REAR: 17.6 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.7 cm | LEFT: 58.0 cm | REAR: 17.7 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.9 cm | LEFT: 57.8 cm | REAR: 17.8 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.9 cm | LEFT: 59.5 cm | REAR: 17.6 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.2 cm | LEFT: 59.8 cm | REAR: 17.4 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.2 cm | LEFT: 58.5 cm | REAR: 17.5 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.7 cm | LEFT: 58.8 cm | REAR: 17.7 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.5 cm | LEFT: 58.7 cm | REAR: 17.6 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.6 cm | LEFT: 58.9 cm | REAR: 17.6 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.5 cm | LEFT: 60.3 cm | REAR: 17.7 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 46.4 cm | LEFT: 60.8 cm | REAR: 17.4 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.4 cm | LEFT: 58.7 cm | REAR: 17.4 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 47.0 cm | LEFT: 60.9 cm | REAR: 18.0 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 46.1 cm | LEFT: 59.9 cm | REAR: 17.9 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.2 cm | LEFT: 60.5 cm | REAR: 17.7 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.9 cm | LEFT: 59.6 cm | REAR: 17.7 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.0 cm | LEFT: 60.3 cm | REAR: 17.6 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.4 cm | LEFT: 59.5 cm | REAR: 17.5 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 46.4 cm | LEFT: 59.2 cm | REAR: 17.5 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 46.5 cm | LEFT: 59.0 cm | REAR: 17.5 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.8 cm | LEFT: 59.7 cm | REAR: 17.5 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 46.0 cm | LEFT: 60.0 cm | REAR: 18.1 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.1 cm | LEFT: 60.3 cm | REAR: 17.9 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.6 cm | LEFT: 59.8 cm | REAR: 17.5 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 45.8 cm | LEFT: 59.2 cm | REAR: 17.1 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 46.2 cm | LEFT: 60.6 cm | REAR: 17.1 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED
+Mode: 0 | Auto: OFF | Yaw: 0.01 | X cm: 0.00 | Global cm: 0.0,0.0 | PWM: 0,0,0,0, | RIGHT: OUT OF RANGE | CENTER: 46.0 cm | LEFT: 58.7 cm | REAR: 17.2 cm | Safety: OOR - SUPERVISED | Rear safety: BLOCKED

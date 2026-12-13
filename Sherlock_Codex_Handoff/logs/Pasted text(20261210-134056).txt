@@ -1,0 +1,1583 @@
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA & SCL TEST
+SDA: HIGH | SCL: HIGH
+SDA & SCL TEST
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SDA: HIGH | SCL: HIGH
+SYSTEM STARTED
+I2C SCANNER
+--------------------
+SCAN: 1
+UPTIME: 0 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+SYSTEM STARTED
+I2C SCANNER
+--------------------
+SCAN: 1
+UPTIME: 0 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 2
+UPTIME: 3 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 3
+UPTIME: 6 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 4
+UPTIME: 9 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 5
+UPTIME: 12 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 6
+UPTIME: 15 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 7
+UPTIME: 18 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 8
+UPTIME: 21 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 9
+UPTIME: 24 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 10
+UPTIME: 27 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 11
+UPTIME: 30 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 12
+UPTIME: 33 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 13
+UPTIME: 36 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 14
+UPTIME: 39 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 15
+UPTIME: 42 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 16
+UPTIME: 45 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 17
+UPTIME: 48 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 18
+UPTIME: 51 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 19
+UPTIME: 54 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 20
+UPTIME: 57 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 21
+UPTIME: 60 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 22
+UPTIME: 63 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 23
+UPTIME: 66 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 24
+UPTIME: 69 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 25
+UPTIME: 72 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 26
+UPTIME: 75 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 27
+UPTIME: 78 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 28
+UPTIME: 81 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 29
+UPTIME: 84 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 30
+UPTIME: 87 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 31
+UPTIME: 90 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 32
+UPTIME: 93 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 33
+UPTIME: 96 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVIOE FUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 34
+UPTIME: 99 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 35
+UPTIME: 102 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 36
+UPTIME: 105 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 37
+UPTIME: 108 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 38
+UPTIME: 111 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 39
+UPTIME: 114 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 40
+UPTIME: 117 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 41
+UPTIME: 120 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 42
+UPTIME: 123 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 43
+UPTIME: 126 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 44
+UPTIME: 129 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 45
+UPTIME: 132 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 46
+UPTIME: 135 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+--------------------
+SCAN: 47
+UPTIME: 138 sec
+DEVICE FOUND: 0x30
+DEVICE FOUND: 0x31
+DEVICE FOUND: 0x32
+DEVICE FOUND: 0x33
+DEVICE FOUND: 0x34
+DEVICE FOUND: 0x35
+DEVICE FOUND: 0x5A
+DEVICE FOUND: 0x68
+TOTAL DEVICES: 8
+TOTAL ERRORS: 0
+--------------------
+
+================================
+SHERLOCK - 6 TOF DIAGNOSTIC
+================================
+SDA: HIGH
+SCL: HIGH
+
+INITIALIZING SENSORS...
+
+FRONT RIGHT | XSHUT: 26 | Address: 0x30 | 
+================================
+SHERLOCK - 6 TOF DIAGNOSTIC
+================================
+SDA: HIGH
+SCL: HIGH
+
+INITIALIZING SENSORS...
+
+FRONT RIGHT | XSHUT: 26 | Address: 0x30 | READY
+FRONT CENTER | XSHUT: 27 | Address: 0x31 | READY
+FRONT LEFT | XSHUT: 28 | Address: 0x32 | READY
+REAR | XSHUT: 29 | Address: 0x33 | READY
+SIDE RIGHT | XSHUT: 30 | Address: 0x34 | READY
+SIDE LEFT | XSHUT: 31 | Address: 0x35 | READY
+
+SENSORS READY: 6/6
+STARTING MEASUREMENTS...
+
+================================
+ROUND: 1 | UPTIME: 8 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.141 | Ambient: 0.172 | Time: 41 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.867 | Ambient: 0.219 | Time: 42 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.828 | Ambient: 0.117 | Time: 42 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.531 | Ambient: 0.078 | Time: 42 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.422 | Ambient: 0.086 | Time: 42 ms
+SIDE LEFT | I2C: OK | Status: 0 - VALID | Distance: 7.5 cm | Signal: 0.648 | Ambient: 0.023 | Time: 40 ms
+
+================================
+ROUND: 2 | UPTIME: 11 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.187 | Ambient: 0.148 | Time: 41 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.906 | Ambient: 0.203 | Time: 42 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.828 | Ambient: 0.125 | Time: 42 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.492 | Ambient: 0.086 | Time: 42 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.367 | Ambient: 0.086 | Time: 42 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.008 | Ambient: 0.023 | Time: 40 ms
+
+================================
+ROUND: 3 | UPTIME: 14 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.211 | Ambient: 0.148 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.852 | Ambient: 0.219 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.914 | Ambient: 0.117 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.531 | Ambient: 0.086 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.398 | Ambient: 0.086 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.039 | Ambient: 0.023 | Time: 40 ms
+
+================================
+ROUND: 4 | UPTIME: 18 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.719 | Ambient: 0.133 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.375 | Ambient: 0.195 | Time: 42 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.430 | Ambient: 0.125 | Time: 42 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.484 | Ambient: 0.094 | Time: 42 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.406 | Ambient: 0.086 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.547 | Ambient: 0.031 | Time: 40 ms
+
+================================
+ROUND: 5 | UPTIME: 21 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.289 | Ambient: 0.031 | Time: 41 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.453 | Ambient: 0.180 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.484 | Ambient: 0.102 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.500 | Ambient: 0.086 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.367 | Ambient: 0.094 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.469 | Ambient: 0.031 | Time: 40 ms
+
+================================
+ROUND: 6 | UPTIME: 25 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.406 | Ambient: 0.031 | Time: 40 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.461 | Ambient: 0.172 | Time: 42 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.430 | Ambient: 0.117 | Time: 42 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.508 | Ambient: 0.086 | Time: 42 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.469 | Ambient: 0.078 | Time: 42 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.961 | Ambient: 0.047 | Time: 40 ms
+
+================================
+ROUND: 7 | UPTIME: 28 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 0 - VALID | Distance: 11.2 cm | Signal: 0.750 | Ambient: 0.031 | Time: 41 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.391 | Ambient: 0.187 | Time: 42 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.414 | Ambient: 0.133 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.469 | Ambient: 0.094 | Time: 42 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.430 | Ambient: 0.086 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.922 | Ambient: 0.039 | Time: 40 ms
+
+================================
+ROUND: 8 | UPTIME: 32 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 0 - VALID | Distance: 5.5 cm | Signal: 0.469 | Ambient: 0.023 | Time: 41 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.430 | Ambient: 0.195 | Time: 42 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.438 | Ambient: 0.125 | Time: 42 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.500 | Ambient: 0.086 | Time: 42 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.406 | Ambient: 0.086 | Time: 42 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.109 | Ambient: 0.031 | Time: 40 ms
+
+================================
+ROUND: 9 | UPTIME: 35 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.766 | Ambient: 0.133 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.461 | Ambient: 0.180 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.445 | Ambient: 0.117 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.484 | Ambient: 0.094 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.445 | Ambient: 0.070 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.633 | Ambient: 0.047 | Time: 39 ms
+
+================================
+ROUND: 10 | UPTIME: 39 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.086 | Ambient: 0.148 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.469 | Ambient: 0.180 | Time: 42 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.445 | Ambient: 0.117 | Time: 42 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.547 | Ambient: 0.078 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.430 | Ambient: 0.078 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.570 | Ambient: 0.039 | Time: 40 ms
+
+======== SUMMARY ========
+FRONT RIGHT | Valid: 2 | Invalid: 8 | Errors: 0 | Success: 20.0%
+FRONT CENTER | Valid: 0 | Invalid: 10 | Errors: 0 | Success: 0.0%
+FRONT LEFT | Valid: 0 | Invalid: 10 | Errors: 0 | Success: 0.0%
+REAR | Valid: 0 | Invalid: 10 | Errors: 0 | Success: 0.0%
+SIDE RIGHT | Valid: 0 | Invalid: 10 | Errors: 0 | Success: 0.0%
+SIDE LEFT | Valid: 1 | Invalid: 9 | Errors: 0 | Success: 10.0%
+=========================
+
+
+================================
+ROUND: 11 | UPTIME: 42 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.273 | Ambient: 0.141 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.453 | Ambient: 0.187 | Time: 42 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.469 | Ambient: 0.117 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.523 | Ambient: 0.078 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.438 | Ambient: 0.086 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.016 | Ambient: 0.039 | Time: 40 ms
+
+================================
+ROUND: 12 | UPTIME: 46 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.141 | Ambient: 0.102 | Time: 41 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.406 | Ambient: 0.187 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.422 | Ambient: 0.125 | Time: 42 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.516 | Ambient: 0.078 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.438 | Ambient: 0.078 | Time: 42 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.242 | Ambient: 0.039 | Time: 40 ms
+
+================================
+ROUND: 13 | UPTIME: 49 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.242 | Ambient: 0.141 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.422 | Ambient: 0.180 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.445 | Ambient: 0.109 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.516 | Ambient: 0.078 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.438 | Ambient: 0.086 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.758 | Ambient: 0.031 | Time: 40 ms
+
+================================
+ROUND: 14 | UPTIME: 53 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.570 | Ambient: 0.133 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.859 | Ambient: 0.172 | Time: 42 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.461 | Ambient: 0.109 | Time: 42 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.547 | Ambient: 0.078 | Time: 42 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.398 | Ambient: 0.078 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.383 | Ambient: 0.031 | Time: 40 ms
+
+================================
+ROUND: 15 | UPTIME: 56 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.461 | Ambient: 0.117 | Time: 41 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.656 | Ambient: 0.187 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.477 | Ambient: 0.102 | Time: 42 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.469 | Ambient: 0.094 | Time: 42 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.469 | Ambient: 0.078 | Time: 42 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.969 | Ambient: 0.039 | Time: 41 ms
+
+================================
+ROUND: 16 | UPTIME: 60 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.320 | Ambient: 0.031 | Time: 40 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.125 | Ambient: 0.141 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.875 | Ambient: 0.031 | Time: 40 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.523 | Ambient: 0.078 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.438 | Ambient: 0.078 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.742 | Ambient: 0.039 | Time: 40 ms
+
+================================
+ROUND: 17 | UPTIME: 63 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 0 - VALID | Distance: 4.6 cm | Signal: 0.312 | Ambient: 0.023 | Time: 40 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.328 | Ambient: 0.148 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.133 | Ambient: 0.031 | Time: 40 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.508 | Ambient: 0.094 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.383 | Ambient: 0.086 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.156 | Ambient: 0.031 | Time: 39 ms
+
+================================
+ROUND: 18 | UPTIME: 67 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.703 | Ambient: 0.070 | Time: 41 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.133 | Ambient: 0.172 | Time: 42 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.469 | Ambient: 0.109 | Time: 42 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.570 | Ambient: 0.070 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.430 | Ambient: 0.078 | Time: 42 ms
+SIDE LEFT | I2C: OK | Status: 0 - VALID | Distance: 2.7 cm | Signal: 0.695 | Ambient: 0.023 | Time: 40 ms
+
+================================
+ROUND: 19 | UPTIME: 70 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.172 | Ambient: 0.133 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.180 | Ambient: 0.172 | Time: 42 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.469 | Ambient: 0.117 | Time: 42 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.531 | Ambient: 0.086 | Time: 42 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.430 | Ambient: 0.086 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 0 - VALID | Distance: 3.1 cm | Signal: 0.070 | Ambient: 0.031 | Time: 40 ms
+
+================================
+ROUND: 20 | UPTIME: 74 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.211 | Ambient: 0.117 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.016 | Ambient: 0.203 | Time: 42 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.492 | Ambient: 0.109 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.531 | Ambient: 0.086 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.383 | Ambient: 0.078 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.133 | Ambient: 0.039 | Time: 40 ms
+
+======== SUMMARY ========
+FRONT RIGHT | Valid: 3 | Invalid: 17 | Errors: 0 | Success: 15.0%
+FRONT CENTER | Valid: 0 | Invalid: 20 | Errors: 0 | Success: 0.0%
+FRONT LEFT | Valid: 0 | Invalid: 20 | Errors: 0 | Success: 0.0%
+REAR | Valid: 0 | Invalid: 20 | Errors: 0 | Success: 0.0%
+SIDE RIGHT | Valid: 0 | Invalid: 20 | Errors: 0 | Success: 0.0%
+SIDE LEFT | Valid: 3 | Invalid: 17 | Errors: 0 | Success: 15.0%
+=========================
+
+
+================================
+ROUND: 21 | UPTIME: 77 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.094 | Ambient: 0.164 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.125 | Ambient: 0.180 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.430 | Ambient: 0.125 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.516 | Ambient: 0.086 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.391 | Ambient: 0.094 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.344 | Ambient: 0.039 | Time: 40 ms
+
+================================
+ROUND: 22 | UPTIME: 81 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.148 | Ambient: 0.141 | Time: 41 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.094 | Ambient: 0.187 | Time: 42 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.438 | Ambient: 0.125 | Time: 42 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.508 | Ambient: 0.078 | Time: 42 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.445 | Ambient: 0.086 | Time: 42 ms
+SIDE LEFT | I2C: OK | Status: 0 - VALID | Distance: 6.9 cm | Signal: 0.734 | Ambient: 0.031 | Time: 40 ms
+
+================================
+ROUND: 23 | UPTIME: 84 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.211 | Ambient: 0.141 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.055 | Ambient: 0.195 | Time: 42 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.469 | Ambient: 0.117 | Time: 42 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.492 | Ambient: 0.078 | Time: 42 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.398 | Ambient: 0.078 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.406 | Ambient: 0.023 | Time: 40 ms
+
+================================
+ROUND: 24 | UPTIME: 87 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.336 | Ambient: 0.141 | Time: 40 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.094 | Ambient: 0.180 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.461 | Ambient: 0.117 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.594 | Ambient: 0.070 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.461 | Ambient: 0.070 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 4 - PHASE FAIL | Distance: INVALID | Signal: 0.250 | Ambient: 0.156 | Time: 41 ms
+
+================================
+ROUND: 25 | UPTIME: 91 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.219 | Ambient: 0.148 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.055 | Ambient: 0.195 | Time: 42 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.484 | Ambient: 0.109 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.508 | Ambient: 0.086 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.430 | Ambient: 0.078 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.672 | Ambient: 0.141 | Time: 41 ms
+
+================================
+ROUND: 26 | UPTIME: 94 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.234 | Ambient: 0.133 | Time: 41 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.102 | Ambient: 0.203 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.492 | Ambient: 0.109 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.500 | Ambient: 0.086 | Time: 42 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.391 | Ambient: 0.086 | Time: 42 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.016 | Ambient: 0.094 | Time: 41 ms
+
+================================
+ROUND: 27 | UPTIME: 98 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.273 | Ambient: 0.125 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.102 | Ambient: 0.180 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.484 | Ambient: 0.117 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.500 | Ambient: 0.086 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.445 | Ambient: 0.078 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.148 | Ambient: 0.063 | Time: 40 ms
+
+================================
+ROUND: 28 | UPTIME: 101 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.195 | Ambient: 0.141 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.055 | Ambient: 0.195 | Time: 42 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.477 | Ambient: 0.117 | Time: 42 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.523 | Ambient: 0.078 | Time: 42 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.414 | Ambient: 0.078 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.469 | Ambient: 0.047 | Time: 40 ms
+
+================================
+ROUND: 29 | UPTIME: 105 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.203 | Ambient: 0.148 | Time: 41 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.117 | Ambient: 0.180 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.453 | Ambient: 0.125 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.516 | Ambient: 0.078 | Time: 42 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.430 | Ambient: 0.086 | Time: 42 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.391 | Ambient: 0.031 | Time: 41 ms
+
+================================
+ROUND: 30 | UPTIME: 108 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.695 | Ambient: 0.125 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.102 | Ambient: 0.172 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.406 | Ambient: 0.133 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.531 | Ambient: 0.070 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.430 | Ambient: 0.086 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.078 | Ambient: 0.016 | Time: 40 ms
+
+======== SUMMARY ========
+FRONT RIGHT | Valid: 3 | Invalid: 27 | Errors: 0 | Success: 10.0%
+FRONT CENTER | Valid: 0 | Invalid: 30 | Errors: 0 | Success: 0.0%
+FRONT LEFT | Valid: 0 | Invalid: 30 | Errors: 0 | Success: 0.0%
+REAR | Valid: 0 | Invalid: 30 | Errors: 0 | Success: 0.0%
+SIDE RIGHT | Valid: 0 | Invalid: 30 | Errors: 0 | Success: 0.0%
+SIDE LEFT | Valid: 4 | Invalid: 26 | Errors: 0 | Success: 13.3%
+=========================
+
+
+================================
+ROUND: 31 | UPTIME: 112 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.102 | Ambient: 0.125 | Time: 41 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.086 | Ambient: 0.156 | Time: 42 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.461 | Ambient: 0.109 | Time: 42 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.500 | Ambient: 0.086 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.406 | Ambient: 0.078 | Time: 42 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.922 | Ambient: 0.055 | Time: 40 ms
+
+================================
+ROUND: 32 | UPTIME: 115 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.156 | Ambient: 0.125 | Time: 41 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.000 | Ambient: 0.164 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.484 | Ambient: 0.102 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.477 | Ambient: 0.086 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.414 | Ambient: 0.078 | Time: 42 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.273 | Ambient: 0.063 | Time: 41 ms
+
+================================
+ROUND: 33 | UPTIME: 119 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.156 | Ambient: 0.148 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.070 | Ambient: 0.180 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.477 | Ambient: 0.117 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.492 | Ambient: 0.094 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.430 | Ambient: 0.086 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.891 | Ambient: 0.055 | Time: 41 ms
+
+================================
+ROUND: 34 | UPTIME: 122 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.172 | Ambient: 0.141 | Time: 41 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.078 | Ambient: 0.180 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.477 | Ambient: 0.117 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.516 | Ambient: 0.086 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.414 | Ambient: 0.094 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 4 - PHASE FAIL | Distance: INVALID | Signal: 0.312 | Ambient: 0.133 | Time: 24 ms
+
+================================
+ROUND: 35 | UPTIME: 126 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.172 | Ambient: 0.141 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.094 | Ambient: 0.195 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.438 | Ambient: 0.117 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.516 | Ambient: 0.078 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.469 | Ambient: 0.086 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.719 | Ambient: 0.047 | Time: 41 ms
+
+================================
+ROUND: 36 | UPTIME: 129 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.180 | Ambient: 0.141 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.086 | Ambient: 0.187 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.453 | Ambient: 0.125 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.516 | Ambient: 0.086 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.391 | Ambient: 0.086 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 0 - VALID | Distance: 7.4 cm | Signal: 0.422 | Ambient: 0.023 | Time: 40 ms
+
+================================
+ROUND: 37 | UPTIME: 133 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.164 | Ambient: 0.141 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.047 | Ambient: 0.195 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.469 | Ambient: 0.117 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.516 | Ambient: 0.078 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.453 | Ambient: 0.078 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.109 | Ambient: 0.023 | Time: 40 ms
+
+================================
+ROUND: 38 | UPTIME: 136 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.211 | Ambient: 0.133 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal:  .03| Ambient: 0.195 | Time: 42 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.477 | Ambient: 0.117 | Time: 42 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.523 | Ambient: 0.078 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.438 | Ambient: 0.078 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 0 - VALID | Distance: 8.1 cm | Signal: 0.773 | Ambient: 0.023 | Time: 39 ms
+
+================================
+ROUND: 39 | UPTIME: 140 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.148 | Ambient: 0.164 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.055 | Ambient: 0.195 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.492 | Ambient: 0.117 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.523 | Ambient: 0.078 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.445 | Ambient: 0.078 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.055 | Ambient: 0.031 | Time: 40 ms
+
+================================
+ROUND: 40 | UPTIME: 143 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.187 | Ambient: 0.133 | Time: 41 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.141 | Ambient: 0.180 | Time: 42 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.461 | Ambient: 0.117 | Time: 42 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.523 | Ambient: 0.078 | Time: 42 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.422 | Ambient: 0.078 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 0 - VALID | Distance: 8.5 cm | Signal: 0.938 | Ambient: 0.023 | Time: 40 ms
+
+======== SUMMARY ========
+FRONT RIGHT | Valid: 3 | Invalid: 37 | Errors: 0 | Success: 7.5%
+FRONT CENTER | Valid: 0 | Invalid: 40 | Errors: 0 | Success: 0.0%
+FRONT LEFT | Valid: 0 | Invalid: 40 | Errors: 0 | Success: 0.0%
+REAR | Valid: 0 | Invalid: 40 | Errors: 0 | Success: 0.0%
+SIDE RIGHT | Valid: 0 | Invalid: 40 | Errors: 0 | Success: 0.0%
+SIDE LEFT | Valid: 7 | Invalid: 33 | Errors: 0 | Success: 17.5%
+=========================
+
+
+================================
+ROUND: 41 | UPTIME: 147 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.141 | Ambient: 0.148 | Time: 41 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.094 | Ambient: 0.180 | Time: 40 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.477 | Ambient: 0.117 | Time: 42 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.516 | Ambient: 0.078 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.391 | Ambient: 0.078 | Time: 42 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.867 | Ambient: 0.047 | Time: 40 ms
+
+================================
+ROUND: 42 | UPTIME: 150 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.156 | Ambient: 0.148 | Time: 41 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.086 | Ambient: 0.180 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.422 | Ambient: 0.125 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.508 | Ambient: 0.086 | Time: 42 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.445 | Ambient: 0.086 | Time: 42 ms
+SIDE LEFT | I2C: OK | Status: 0 - VALID | Distance: 7.5 cm | Signal: 0.789 | Ambient: 0.023 | Time: 41 ms
+
+================================
+ROUND: 43 | UPTIME: 154 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.187 | Ambient: 0.141 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.078 | Ambient: 0.180 | Time: 42 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.469 | Ambient: 0.117 | Time: 42 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.547 | Ambient: 0.070 | Time: 42 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.375 | Ambient: 0.094 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.406 | Ambient: 0.047 | Time: 40 ms
+
+================================
+ROUND: 44 | UPTIME: 157 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.156 | Ambient: 0.148 | Time: 41 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.070 | Ambient: 0.187 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.445 | Ambient: 0.117 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.492 | Ambient: 0.086 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.422 | Ambient: 0.086 | Time: 42 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.867 | Ambient: 0.047 | Time: 40 ms
+
+================================
+ROUND: 45 | UPTIME: 160 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.203 | Ambient: 0.133 | Time: 41 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.070 | Ambient: 0.187 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.422 | Ambient: 0.133 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.523 | Ambient: 0.078 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.391 | Ambient: 0.078 | Time: 42 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.187 | Ambient: 0.055 | Time: 41 ms
+
+================================
+ROUND: 46 | UPTIME: 164 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.180 | Ambient: 0.133 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.031 | Ambient: 0.195 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.453 | Ambient: 0.117 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.539 | Ambient: 0.078 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.438 | Ambient: 0.078 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.891 | Ambient: 0.047 | Time: 39 ms
+
+================================
+ROUND: 47 | UPTIME: 167 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.180 | Ambient: 0.141 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.055 | Ambient: 0.187 | Time: 42 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.469 | Ambient: 0.117 | Time: 42 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.500 | Ambient: 0.086 | Time: 42 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.438 | Ambient: 0.086 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 4 - PHASE FAIL | Distance: INVALID | Signal: 0.297 | Ambient: 0.125 | Time: 40 ms
+
+================================
+ROUND: 48 | UPTIME: 171 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.148 | Ambient: 0.125 | Time: 41 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.727 | Ambient: 0.156 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.617 | Ambient: 0.109 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.547 | Ambient: 0.094 | Time: 40 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.914 | Ambient: 0.070 | Time: 42 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.133 | Ambient: 0.109 | Time: 41 ms
+
+================================
+ROUND: 49 | UPTIME: 174 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 4 - PHASE FAIL | Distance: INVALID | Signal: 0.148 | Ambient: 0.141 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.352 | Ambient: 0.180 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.750 | Ambient: 0.109 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.688 | Ambient: 0.070 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.016 | Ambient: 0.063 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.633 | Ambient: 0.141 | Time: 41 ms
+
+================================
+ROUND: 50 | UPTIME: 178 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 4 - PHASE FAIL | Distance: INVALID | Signal: 0.164 | Ambient: 0.141 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.359 | Ambient: 0.203 | Time: 42 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.672 | Ambient: 0.109 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.133 | Ambient: 0.102 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.992 | Ambient: 0.070 | Time: 42 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.656 | Ambient: 0.125 | Time: 41 ms
+
+======== SUMMARY ========
+FRONT RIGHT | Valid: 3 | Invalid: 47 | Errors: 0 | Success: 6.0%
+FRONT CENTER | Valid: 0 | Invalid: 50 | Errors: 0 | Success: 0.0%
+FRONT LEFT | Valid: 0 | Invalid: 50 | Errors: 0 | Success: 0.0%
+REAR | Valid: 0 | Invalid: 50 | Errors: 0 | Success: 0.0%
+SIDE RIGHT | Valid: 0 | Invalid: 50 | Errors: 0 | Success: 0.0%
+SIDE LEFT | Valid: 8 | Invalid: 42 | Errors: 0 | Success: 16.0%
+=========================
+
+
+================================
+ROUND: 51 | UPTIME: 181 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 4 - PHASE FAIL | Distance: INVALID | Signal: 0.172 | Ambient: 0.141 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.422 | Ambient: 0.187 | Time: 42 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.516 | Ambient: 0.133 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.711 | Ambient: 0.086 | Time: 40 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.039 | Ambient: 0.063 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.617 | Ambient: 0.133 | Time: 41 ms
+
+================================
+ROUND: 52 | UPTIME: 185 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 4 - PHASE FAIL | Distance: INVALID | Signal: 0.148 | Ambient: 0.148 | Time: 41 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.422 | Ambient: 0.187 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.586 | Ambient: 0.133 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.711 | Ambient: 0.086 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.000 | Ambient: 0.070 | Time: 42 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.672 | Ambient: 0.125 | Time: 42 ms
+
+================================
+ROUND: 53 | UPTIME: 188 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 4 - PHASE FAIL | Distance: INVALID | Signal: 0.211 | Ambient: 0.141 | Time: 41 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.711 | Ambient: 0.187 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.484 | Ambient: 0.125 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.383 | Ambient: 0.078 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.328 | Ambient: 0.078 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.945 | Ambient: 0.039 | Time: 40 ms
+
+================================
+ROUND: 54 | UPTIME: 192 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.109 | Ambient: 0.047 | Time: 41 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.273 | Ambient: 0.187 | Time: 42 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.523 | Ambient: 0.125 | Time: 42 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.602 | Ambient: 0.070 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.891 | Ambient: 0.070 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 0 - VALID | Distance: 6.9 cm | Signal: 0.930 | Ambient: 0.031 | Time: 40 ms
+
+================================
+ROUND: 55 | UPTIME: 195 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 4 - PHASE FAIL | Distance: INVALID | Signal: 0.180 | Ambient: 0.141 | Time: 42 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.250 | Ambient: 0.164 | Time: 42 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.547 | Ambient: 0.117 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.547 | Ambient: 0.094 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.883 | Ambient: 0.070 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.625 | Ambient: 0.047 | Time: 40 ms
+
+================================
+ROUND: 56 | UPTIME: 199 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.344 | Ambient: 0.133 | Time: 41 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.273 | Ambient: 0.172 | Time: 40 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.563 | Ambient: 0.109 | Time: 42 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.594 | Ambient: 0.078 | Time: 42 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.914 | Ambient: 0.063 | Time: 42 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.781 | Ambient: 0.078 | Time: 41 ms
+
+================================
+ROUND: 57 | UPTIME: 202 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.187 | Ambient: 0.117 | Time: 41 ms
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.250 | Ambient: 0.164 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.547 | Ambient: 0.117 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.570 | Ambient: 0.086 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.852 | Ambient: 0.086 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.469 | Ambient: 0.031 | Time: 41 ms
+
+================================
+ROUND: 58 | UPTIME: 206 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C ERROR: 2
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.289 | Ambient: 0.156 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.555 | Ambient: 0.109 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.578 | Ambient: 0.086 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.875 | Ambient: 0.078 | Time: 41 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.273 | Ambient: 0.039 | Time: 41 ms
+
+================================
+ROUND: 59 | UPTIME: 209 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C ERROR: 2
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.266 | Ambient: 0.156 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.547 | Ambient: 0.109 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.563 | Ambient: 0.086 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.805 | Ambient: 0.094 | Time: 42 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.680 | Ambient: 0.039 | Time: 41 ms
+
+================================
+ROUND: 60 | UPTIME: 213 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C ERROR: 2
+FRONT CENTER | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.289 | Ambient: 0.156 | Time: 41 ms
+FRONT LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.508 | Ambient: 0.117 | Time: 41 ms
+REAR | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.578 | Ambient: 0.086 | Time: 41 ms
+SIDE RIGHT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.813 | Ambient: 0.094 | Time: 42 ms
+SIDE LEFT | I2C: OK | Status: 2 - SIGNAL FAIL | Distance: INVALID | Signal: 0.187 | Ambient: 0.031 | Time: 41 ms
+
+======== SUMMARY ========
+FRONT RIGHT | Valid: 3 | Invalid: 54 | Errors: 3 | Success: 5.0%
+FRONT CENTER | Valid: 0 | Invalid: 60 | Errors: 0 | Success: 0.0%
+FRONT LEFT | Valid: 0 | Invalid: 60 | Errors: 0 | Success: 0.0%
+REAR | Valid: 0 | Invalid: 60 | Errors: 0 | Success: 0.0%
+SIDE RIGHT | Valid: 0 | Invalid: 60 | Errors: 0 | Success: 0.0%
+SIDE LEFT | Valid: 9 | Invalid: 51 | Errors: 0 | Success: 15.0%
+=========================
+
+
+================================
+ROUND: 61 | UPTIME: 216 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C ERROR: 2
+FRONT CENTER | I2C ERROR: 5
+FRONT LEFT | I2C ERROR: 2
+REAR | I2C ERROR: 2
+SIDE RIGHT | I2C ERROR: 2
+SIDE LEFT | I2C ERROR: 2
+
+================================
+ROUND: 62 | UPTIME: 219 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C ERROR: 2
+FRONT CENTER | I2C ERROR: 2
+FRONT LEFT | I2C ERROR: 2
+REAR | I2C ERROR: 2
+SIDE RIGHT | I2C ERROR: 2
+SIDE LEFT | I2C ERROR: 2
+
+================================
+ROUND: 63 | UPTIME: 222 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C ERROR: 2
+FRONT CENTER | I2C ERROR: 2
+FRONT LEFT | I2C ERROR: 2
+REAR | I2C ERROR: 2
+SIDE RIGHT | I2C ERROR: 2
+SIDE LEFT | I2C ERROR: 2
+
+================================
+ROUND: 64 | UPTIME: 226 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C ERROR: 2
+FRONT CENTER | I2C ERROR: 2
+FRONT LEFT | I2C ERROR: 2
+REAR | I2C ERROR: 2
+SIDE RIGHT | I2C ERROR: 2
+SIDE LEFT | I2C ERROR: 2
+
+================================
+ROUND: 65 | UPTIME: 229 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C ERROR: 2
+FRONT CENTER | I2C ERROR: 2
+FRONT LEFT | I2C ERROR: 2
+REAR | I2C ERROR: 2
+SIDE RIGHT | I2C ERROR: 2
+SIDE LEFT | I2C ERROR: 2
+
+================================
+ROUND: 66 | UPTIME: 232 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C ERROR: 2
+FRONT CENTER | I2C ERROR: 2
+FRONT LEFT | I2C ERROR: 2
+REAR | I2C ERROR: 2
+SIDE RIGHT | I2C ERROR: 2
+SIDE LEFT | I2C ERROR: 2
+
+================================
+ROUND: 67 | UPTIME: 235 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C ERROR: 2
+FRONT CENTER | I2C ERROR: 2
+FRONT LEFT | I2C ERROR: 2
+REAR | I2C ERROR: 2
+SIDE RIGHT | I2C ERROR: 2
+SIDE LEFT | I2C ERROR: 2
+
+================================
+ROUND: 68 | UPTIME: 238 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C ERROR: 2
+FRONT CENTER | I2C ERROR: 2
+FRONT LEFT | I2C ERROR: 2
+REAR | I2C ERROR: 2
+SIDE RIGHT | I2C ERROR: 2
+SIDE LEFT | I2C ERROR: 2
+
+================================
+ROUND: 69 | UPTIME: 242 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C ERROR: 2
+FRONT CENTER | I2C ERROR: 2
+FRONT LEFT | I2C ERROR: 2
+REAR | I2C ERROR: 2
+SIDE RIGHT | I2C ERROR: 2
+SIDE LEFT | I2C ERROR: 2
+
+================================
+ROUND: 70 | UPTIME: 245 sec
+SDA: HIGH | SCL: HIGH
+--------------------------------
+FRONT RIGHT | I2C ERROR: 2
+FRONT CENTER | I2C ERROR: 2
+FRONT LEFT | I2C ERROR: 2
+REAR | I2C ERROR: 2
+SIDE RIGHT | I2C ERROR: 2
+SIDE LEFT | I2C ERROR: 2
+
+======== SUMMARY ========
+FRONT RIGHT | Valid: 3 | Invalid: 54 | Errors: 13 | Success: 4.3%
+FRONT CENTER | Valid: 0 | Invalid: 60 | Errors: 10 | Success: 0.0%
+FRONT LEFT | Valid: 0 | Invalid: 60 | Errors: 10 | Success: 0.0%
+REAR | Valid: 0 | Invalid: 60 | Errors: 10 | Success: 0.0%
+SIDE RIGHT | Valid: 0 | Invalid: 60 | Errors: 10 | Success: 0.0%
+SIDE LEFT | Valid: 9 | Invalid: 51 | Errors: 10 | Success: 12.9%
+=========================
+

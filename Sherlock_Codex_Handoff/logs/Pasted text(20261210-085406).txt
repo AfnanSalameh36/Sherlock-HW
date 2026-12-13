@@ -1,0 +1,2352 @@
+--------------------
+tus: 2
+SIDE LEFT : INVAFRONT RIGHT : READY
+FRONT CENTER : READY
+FRONT LEFT : READY
+REAR : READY
+SIDE RIGHT : READY
+SIDE LEFT : READY
+=====================
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2--------------------
+SHERLOCK - 6 TOF TEST
+=====================
+FRONT RIGHT : READY
+FRONT CENTER : READY
+FRONT LEFT : READY
+REAR : READY
+SIDE RIGHT : READY
+SIDE LEFT : READY
+=====================
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : OUT OF RANGE
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : OUT OF RANGE
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : OUT OF RANGE
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : OUT OF RANGE
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : OUT OF RANGE
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : OUT OF RANGE
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : OUT OF RANGE
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : OUT OF RANGE
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : 4.5 cm
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : 4.4 cm
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : 3.4 cm
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : 3.2 cm
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : 3.2 cm
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : 2.9 cm
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : 6.2 cm
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : 4.3 cm
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : 2.9 cm
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : 2.1 cm
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : 2.2 cm
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : 2.7 cm
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : 2.8 cm
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : 4.3 cm
+FRONT LEFT : 4.4 cm
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : OUT OF RANGE
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : OUT OF RANGE
+FRONT CENTER : 7.3 cm
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : 9.3 cm
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : 3.0 cm
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : 3.1 cm
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : 2.8 cm
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : 2.7 cm
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : 2.7 cm
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : 4.7 cm
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : 4.9 cm
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : 4.8 cm
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : 4.9 cm
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : 4.5 cm
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : 4.7 cm
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : 4.8 cm
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : 4.8 cm
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : 4.5 cm
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : 4.8 cm
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : 4.7 cm
+SIDE LEFT : 2.7 cm
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : 4.6 cm
+SIDE LEFT : 2.8 cm
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : 4.7 cm
+SIDE LEFT : 2.7 cm
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : 4.8 cm
+SIDE LEFT : 2.6 cm
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : 4.6 cm
+SIDE LEFT : 2.8 cm
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : 4.6 cm
+SIDE LEFT : 2.8 cm
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : 2.7 cm
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : 2.8 cm
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : 2.9 cm
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : 2.7 cm
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : 2.7 cm
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : INVALID - Status: 2
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : 8.5 cm
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : 6.9 cm
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : INVALID - Status: 2
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : INVALID - Status: 2
+---------------------
+FRONT RIGHT : INVALID - Status: 2
+FRONT CENTER : OUT OF RANGE
+FRONT LEFT : OUT OF RANGE
+REAR : INVALID - Status: 2
+SIDE RIGHT : INVALID - Status: 2
+SIDE LEFT : 
