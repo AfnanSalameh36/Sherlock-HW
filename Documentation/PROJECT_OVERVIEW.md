@@ -54,7 +54,7 @@ If both directions fail, reassess for another safe strategy or stop safely. Avoi
 ## Workspace
 
 - [Movement_Baseline](../Arduino/Movement_Baseline/Movement_Baseline.ino) preserves V4.7.1, the selected four-ToF movement reference. It handles three front sensors and one rear sensor. Six-sensor movement remains unverified.
-- [Movement_Development](../Arduino/Movement_Development/README.md) contains V4.7.2-A for stationary six-ToF and MPU6050 timing tests. Movement is disabled. Recovery changes await stationary characterization and separate approval.
+- [Movement_Development](../Arduino/Movement_Development/README.md) contains the accepted V4.7.2-A stationary reference and the approved V4.7.2-B recovery candidate. Physical movement and recovery validation are pending.
 - `Arduino/Diagnostics/` separates the initial six-ToF diagnostic from the transcription of the historically successful configuration. See [test evidence](TEST_LOG.md#tof-handoff) for the limits of that result.
 - `Sherlock_Codex_Handoff/` is a local, untracked reference bundle containing the original sources, history, failed experiments, and logs. Preserve it unchanged. Archived versions are excluded from active development.
 - [Tools/Compile-Arduino.ps1](../Tools/Compile-Arduino.ps1) builds individual sketches with the Arduino IDE toolchain. `Build/Arduino/` retains local logs.

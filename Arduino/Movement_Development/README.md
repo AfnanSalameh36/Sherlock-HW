@@ -41,4 +41,29 @@ The sketch sends a group approximately once per second. It formats one line at a
 1. Obtain separate upload and hardware approvals first. Verify the [electrical and startup checks](../../Documentation/WIRING.md#integration-checks), external regulated 3.3 V sensor supply and XSHUT levels. Keep drive, drawer and servo power isolated. Secure the chassis and leave it still through calibration.
 2. Capture 115200 baud telemetry at 50 kHz for at least one minute. Check `imu_init=1 imu_live=1 tof=1`, six R states, advancing counts, ages and maximum gaps. Record timeouts, errors, stale flags, IMU and loop maxima and PI intervals.
 3. Place a flat target about 30 cm in front of each sensor in turn, holding it still for several reports. Remove it between positions. Repeat both physical sides from the robot's perspective. Record which side consistently changes SIDE_A and which changes SIDE_B. If ambiguous, keep both `UNCONFIRMED`.
-4. Save observations in the [test log](../../Documentation/TEST_LOG.md). Investigate failed starts, lost IMU sampling, timeouts, errors, stale channels or inconsistent responses before judging acquisition reliable. V4.7.2-B requires separate approval.
+4. Save observations in the [test log](../../Documentation/TEST_LOG.md). Investigate failed starts, lost IMU sampling, timeouts, errors, stale channels or inconsistent responses before judging acquisition reliable. The owner subsequently accepted the initial stationary pass and approved V4.7.2-B development.
+
+## V4.7.2-B obstacle recovery
+
+[Sherlock_V4_7_2_B.ino](Sherlock_V4_7_2_B/Sherlock_V4_7_2_B.ino) uses the accepted V4.7.2-A acquisition and the V4.7.1 drive controller. The owner confirmed SIDE_LEFT on D30/0x34 and SIDE_RIGHT on D31/0x35. V4.7.2-A's Side A/Side B labels above describe the preserved stationary sketch.
+
+- The default build disables motor output. An explicitly authorized movement build requires the compiler definition `SHERLOCK_ENABLE_MOTORS=1`. Startup remains idle pending a complete `AUTO` command over USB serial at 115200 baud. `PAUSE` or `S` stops motion and preserves the encounter. `RESUME` reassesses current conditions. `STOP` ends the run and clears the encounter. This candidate exposes autonomous run controls over USB serial.
+- During recovery, the first blocked heading anchors targets at −30° and +30°. Fresh measured corner and lateral ranges determine the score. Both side sensors and the rear sensor need fresh measurements for rotation. Side readings are excluded from forward obstacle decisions.
+- A failed branch stays excluded through reversals, brief motion and interruptions. A reverse is allowed only with fresh measured rear clearance of at least 350 mm, and stops at 200 mm or loss of a fresh valid rear return. Nominal reverse is 10 cm at a 4 cm/s speed cap. Both failed branches can trigger a final safe backoff followed by a stop. There is no automatic retry of failed branches.
+- Recovery history clears after at least 20 cm of forward segment progress and 10 cm of net displacement from the encounter origin, or when the operator ends the run. A recovery that exceeds 45 seconds stops when idle. While the encounter is within that limit, a deliberate pause and resume can reassess clearance while retaining failed branches.
+- The 250 mm lateral threshold is provisional. Source notes describe a nominal 35 × 30 cm chassis. Actual outer dimensions, side sensor offsets and axes, corner sweep, and projections from the arm and drawer remain `UNCONFIRMED`. The threshold needs physical validation for both 30° and larger encounter-relative turns.
+- Telemetry reports stage, branch, failure bits and headings alongside sensor and timing status. A failure mask of 1 denotes left, 2 denotes right, and 3 denotes both. See the [test log](../../Documentation/TEST_LOG.md) for verification scope.
+
+
+### Supervised B movement configuration
+
+From the repository root, compile to a separate build directory. The default sketch build keeps motor output disabled.
+
+```powershell
+arduino-cli compile --fqbn arduino:avr:mega:cpu=atmega2560 --clean --warnings all --build-path .\Build\Arduino\B-supervised\motor-enabled --build-property 'compiler.cpp.extra_flags=-DSHERLOCK_ENABLE_MOTORS=1' .\Arduino\Movement_Development\Sherlock_V4_7_2_B\Sherlock_V4_7_2_B.ino
+```
+
+1. Before an approved upload or reset check, keep the drive, drawer and servo power isolated. Verify drive-driver inputs through reset and bootloader handoff and check the drawer input on Mega D13. The packaged Mega bootloader source uses the PB7 progress LED, which maps to D13. The installed bootloader and actual output behavior remain `UNCONFIRMED`.
+2. After separate upload approval, use the motor-enabled build artifact for the Mega on COM10. Open USB serial at 115200 baud with newline enabled and automatic command sending disabled. Wait for `en=1 stage=0`, `imu=1 tof=1`, fresh front readings and zero wheel targets and PWM. Confirm idle behavior after reset while drive power is isolated.
+3. After separate motor activation approval, restore drive power for the supervised test and explicitly send `AUTO` followed by newline. The start checks require idle stage, healthy IMU, usable front data and stillness. `PAUSE` or `S` zeros drive and preserves encounter state. `RESUME` requires a paused run with usable sensors and stillness. `STOP` ends the run and clears the encounter. Keep physical drive-power cutoff available.
+4. Log single-obstacle avoidance, failed-direction recovery, and multi-obstacle navigation separately. Capture `yaw`, `H0`, `target`, `encounter`, `fail`, `branch` and `stage`. Headings are in tenths of a degree and wrapped to ±180°. H0 applies when `encounter=1`. Each supervised frame includes signed `target_0.1rpm`, `measured_0.1rpm` and `pwm` for wheels 0 front left, 1 front right, 2 rear left, 3 rear right. Stage values are 0 OFF, 1 APPROACH, 2 PLAN, 3 TURN, 4 VERIFY, 5 BACKOFF, 6 BLOCKED, 7 SENSOR_RECOVERY, 8 PAUSED and 9 FAULT. The frame runs about once a second and is sent in TX-buffer-sized chunks.

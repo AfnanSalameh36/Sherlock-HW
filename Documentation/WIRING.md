@@ -34,8 +34,8 @@ Mega D and A numbers are Arduino pin labels. Raspberry Pi GPIO numbers use BCM n
 | D27 | Front Center ToF XSHUT |
 | D28 | Front Left ToF XSHUT |
 | D29 | Rear ToF XSHUT |
-| D30 | Side Left ToF XSHUT per wiring record. Physical side `UNCONFIRMED` |
-| D31 | Side Right ToF XSHUT per wiring record. Physical side `UNCONFIRMED` |
+| D30 | Side Left ToF XSHUT, physically confirmed by owner |
+| D31 | Side Right ToF XSHUT, physically confirmed by owner |
 | D32-D53 | Unassigned in current documentation |
 | A0 | MQ-2 analog output |
 | A1-A15 | Unassigned in current documentation |
@@ -82,11 +82,11 @@ Every device in the next table uses Mega D20 for SDA, D21 for SCL, and common GN
 
 ### Installed ToF sensors
 
-**D30/D31 physical orientation is `UNCONFIRMED`.** The table retains the owner's documented assignments. The [initial diagnostic](../Arduino/Diagnostics/ToF_6_Initial_Diagnostic/ToF_6_Initial_Diagnostic.ino) labels D30/0x34 right and D31/0x35 left. The [handoff transcription](../Arduino/Diagnostics/ToF_6_Validated_Test/ToF_6_Validated_Test.ino) labels them left and right respectively. Neither naming convention establishes physical orientation. Refer to pin/address pairs until an approved physical check identifies each side.
+**Owner-confirmed physical mapping, 2026-12-13.** D30/0x34 is side left and D31/0x35 is side right. The original diagnostic used reversed labels. Both diagnostic sources are retained as historical evidence.
 
 [V4.7.1](../Arduino/Movement_Baseline/Movement_Baseline.ino) only initializes D26–D29 at 0x30–0x33. It leaves both side XSHUT lines unmanaged, so the additional sensors could interfere at the default address 0x29. Preserve the baseline for comparison only. Do not upload it unchanged to the six-sensor assembly.
 
-[V4.7.2-A](../Arduino/Movement_Development/README.md) uses **Side A** for D30/0x34 and **Side B** for D31/0x35. The table below preserves the owner's original wiring labels. Physical left/right remains `UNCONFIRMED`. No pins or connections changed.
+[V4.7.2-B](../Arduino/Movement_Development/README.md) uses SIDE_LEFT and SIDE_RIGHT for the confirmed pairs. V4.7.2-A keeps its original Side A and Side B labels for the stationary record.
 
 | Sensor | XSHUT Pin | Assigned 7-bit I2C Address |
 |---|---|---|
@@ -97,7 +97,7 @@ Every device in the next table uses Mega D20 for SDA, D21 for SCL, and common GN
 | Side Left | D30 | 0x34 |
 | Side Right | D31 | 0x35 |
 
-At each startup, firmware must use XSHUT to initialize one sensor at a time and assign its unique address before releasing the next sensor. Verify address and position together after startup. Actual initialization is `UNCONFIRMED`.
+At each startup, firmware must use XSHUT to initialize one sensor at a time and assign its unique address before releasing the next sensor. Verify address and position together after startup. The owner reported six working channels on V4.7.2-A during the stationary test. Startup repeatability and operation under motor load remain `UNCONFIRMED`.
 
 Never drive XSHUT to 5 V. Use a low output followed by high-impedance release only after verifying the actual module's pull-up, voltage, and compatibility. Do not enable a 5 V pull-up on release. See the [ST VL53L0X electrical reference](https://www.st.com/resource/en/datasheet/vl53l0x.pdf) and check the installed breakout separately.
 

@@ -132,3 +132,58 @@ A successful build establishes compilation for the recorded configuration. An up
 | Expected behavior | UNCONFIRMED |
 | Observed behavior and supporting evidence | UNCONFIRMED |
 | Result, limitations, and follow-up | UNCONFIRMED |
+
+## V4.7.2-A owner stationary results
+
+The owner accepted the initial stationary sensor-integration pass on 2026-12-13 and physically confirmed D30/0x34 as left and D31/0x35 as right. This supersedes the side-mapping uncertainty in the historical records above.
+
+- Approximately 40 seconds of available measurement at a reported 50 kHz, with motors disabled. Six of six ToFs worked. There were 3,875 valid measurements out of 3,876, one OOR, zero invalid measurements, zero I²C communication errors and zero Wire timeouts.
+- Maximum IMU sample gap was 17.12 ms, maximum sensor measurement gap 125 ms, maximum control-loop duration 8.14 ms, and maximum idle PI interval 105.02 ms.
+- The startup banner repeated during calibration. No subsequent reset was visible during measurement. The reason for the repeat, long-duration stability, and operation under motor load remain `UNCONFIRMED`.
+
+## V4.7.2-B compile and software checks
+
+On 2026-12-13 both configurations compiled with exit code 0 for `arduino:avr:mega:cpu=atmega2560` using CLI 1.6.0, AVR Boards 1.8.8, AVR GCC 7.3.0, Wire 1.0 and Pololu VL53L0X 1.3.1. The PowerShell wrapper could not start because `pwsh` was unavailable on PATH. The installed CLI was run directly with clean, verbose builds and all warnings enabled.
+
+| Configuration | Flash bytes | Static SRAM bytes | Local log under Build/Arduino |
+| --- | ---: | ---: | --- |
+| Default, motor output disabled | 24,690 | 1,292 | Sherlock_V4_7_2_B-20261213-091359-default.log |
+| Motor-enabled, compile only | 27,002 | 1,400 | Sherlock_V4_7_2_B-20261213-091359-motor-enabled-compile-only.log |
+
+Both builds emitted four unused-parameter warnings in AVR core `new.cpp`. Source comparisons confirmed preserved acquisition, drive functions, pins and movement constants. A host-side JavaScript translation of the planner, with a stub clock, range inputs and drive, exercised the 60° opposite turn, yaw wrap, interrupted turn, rear OOR during reverse, short forward failure, side wall during forward motion, and the stop after both branches failed.
+
+No firmware upload, serial session, or hardware activation was performed. Actual startup output levels, 250 mm lateral threshold, timing under load, pose estimates, and physical recovery remain `UNCONFIRMED`. Pause and resume retention was reviewed in source and requires runtime validation.
+
+## V4.7.2-B owner stationary physical validation
+
+**2026-12-13. Passed, owner-reported.** Motor-disabled B operated all six ToF sensors at a reported I²C rate of 50 kHz. Across approximately 129 seconds, the owner recorded 12,455 valid measurements and zero invalid measurements, OOR measurements, I²C errors or Wire timeouts. No reset was visible during the supplied observation. Motors remained disabled throughout.
+
+| Timing measurement | Maximum |
+| --- | ---: |
+| IMU sample gap | 17.132 ms |
+| ToF measurement gap | 126 ms |
+| Control-loop duration | 8.296 ms |
+| Idle PI interval | 106.788 ms |
+
+This pass covers stationary sensing and idle timing. Loaded motion, physical recovery, startup pin levels, and extended stability remain `UNCONFIRMED`.
+
+## V4.7.2-B supervised build and regression review
+
+**2026-12-13. Compile and host checks passed.** Arduino CLI 1.6.0, AVR Boards 1.8.8, AVR GCC 7.3.0, Wire 1.0 and Pololu VL53L0X 1.3.1 built both configurations for `arduino:avr:mega:cpu=atmega2560`. The documented PowerShell wrapper could not launch because `pwsh` was unavailable on PATH. Clean direct CLI builds both returned exit code 0, each with four unused-parameter warnings in AVR core `new.cpp`.
+
+| Configuration | Flash | Static SRAM | Local log under Build/Arduino/B-supervised-20261213-092625 |
+| --- | ---: | ---: | --- |
+| Stationary default | 24,690 B | 1,292 B | stationary/compile.log |
+| Supervised motor-enabled | 27,212 B | 1,400 B | motor-enabled/compile.log |
+
+The telemetry-only addition is compiled into the supervised build. The stationary default retains its original telemetry and memory figures. Host checks exercised the translated B planner and serial parser with stubbed input, clock and drive. Cases passed for idle reset, rejection of incomplete start and motor-disabled start, continuous forward entry, opposite turn and yaw wrap, interrupted turn, pause/resume with failure retention, side wall during forward motion, rear OOR during reverse, both branches failing, and rejection of start/resume after a simulated latched fault.
+
+Source review verified the 10 ms AVR Wire timeout with TWI reset, a sticky timeout check across transactions and Pololu calls, and a 200 ms Pololu initialization timeout. Runtime polls check data-ready once and advance to the next sensor even on errors. The Wire limit applies to individual wait phases, and a control-loop pass can involve multiple phases. Hardware fault injection, motor-enabled telemetry timing, and physical stop behavior remain `UNCONFIRMED`. No upload or hardware activation was performed during this preparation.
+
+## V4.7.2-B supervised upload and stationary startup, 2026-12-13
+
+The owner approved the upload and confirmed physical isolation of drive, drawer, and servo power. Exclusive access to COM10 passed before upload. AVRDUDE 8.0-arduino.1 used the Mega 2560 `wiring` bootloader at 115200 baud, read device signature `1E 98 01`, wrote and read back all 27,212 flash bytes, and exited 0. The existing artifact was `Build/Arduino/B-supervised-20261213-092625/motor-enabled/Sherlock_V4_7_2_B.ino.hex` under `D:\Sherlock-HW`. Its SHA-256 was `F4F535BFE3077911DD8D022CF8D799F3B30A7D9E7313631EC29AC1F3ABB643F4`.
+
+**Stationary startup failed.** The receive-only capture at 115200 baud included `FAULT: IMU INIT FAILED` and `FAULT: TOF INIT FAILED`. The firmware reported `en=1 stage=9 imu=0 tof=0 to=2` through the last observed status at `ms=20000`. Stage 9 is `FAULT`. Complete wheel frames showed zero target RPM, measured RPM, and PWM for each of wheels 0–3. Sensor rail voltage, the cause of the two initialization failures, and physical drive-input and D13 levels during reset remain `UNCONFIRMED`.
+
+COM10 was closed after capture. No serial commands were sent. No recompile, firmware source or parameter edits, or actuator activation occurred.

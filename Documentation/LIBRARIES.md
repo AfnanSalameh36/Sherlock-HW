@@ -43,3 +43,7 @@ V4.7.1 uses Pololu continuous ranging and reads MPU6050 registers directly throu
 - Raspberry Pi OS, runtime, RTC and SPI display support, application, logging and OAK-D package versions remain `UNCONFIRMED`.
 
 Record each confirmed dependency with its source, purpose, version and code revision. Review resource use in [WIRING.md](WIRING.md) and record build and hardware results separately in [TEST_LOG.md](TEST_LOG.md).
+
+## V4.7.2-B
+
+V4.7.2-B retains the V4.7.2-A dependencies and Wire timeout APIs. Its local builds use Arduino CLI 1.6.0, AVR Boards 1.8.8, Wire 1.0 and Pololu VL53L0X 1.3.1.
