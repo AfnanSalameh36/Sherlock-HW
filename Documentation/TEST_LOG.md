@@ -187,3 +187,68 @@ The owner approved the upload and confirmed physical isolation of drive, drawer,
 **Stationary startup failed.** The receive-only capture at 115200 baud included `FAULT: IMU INIT FAILED` and `FAULT: TOF INIT FAILED`. The firmware reported `en=1 stage=9 imu=0 tof=0 to=2` through the last observed status at `ms=20000`. Stage 9 is `FAULT`. Complete wheel frames showed zero target RPM, measured RPM, and PWM for each of wheels 0–3. Sensor rail voltage, the cause of the two initialization failures, and physical drive-input and D13 levels during reset remain `UNCONFIRMED`.
 
 COM10 was closed after capture. No serial commands were sent. No recompile, firmware source or parameter edits, or actuator activation occurred.
+
+## V4.7.3 progressive recovery
+
+**2026-12-13 · Owner report for B.** The later physical test confirmed operation of the four motors, four encoders, six ToFs, IMU, forward motion, PI speed control and 30° rotation. This report does not establish the cause of the earlier startup failure or validate V4.7.3. Exact test build, logs, calibration accuracy and stopping distances are `UNCONFIRMED`.
+
+**Build checks.** [New sketch](../Arduino/Movement_Development/Sherlock_V4_7_3/Sherlock_V4_7_3.ino) derived from B at `2f09c32`. Final SHA-256 `12fcab3f4238fd8738e68c00c4ba72b39c1e847cb98666dfff768230db552c73`. The preserved B working file remained `09dcb7bbff42a87321b5a11aeb0b62404b84b4d453e091ba452cbd3458906739`. Its source defaults to motor output enabled. V4.7.3 defaults to disabled.
+
+Target `arduino:avr:mega:cpu=atmega2560`, Arduino CLI 1.5.1 bundled with the IDE, AVR Boards 1.8.8, AVR GCC 7.3.0, Wire 1.0 and Pololu VL53L0X 1.3.1. The project script compiled the default builds. The CLI compiled the optional configuration separately using `compiler.cpp.extra_flags=-DSHERLOCK_ENABLE_MOTORS=1`. Clean builds with all warnings enabled exited 0. Each emitted four unused-parameter warnings in AVR core `new.cpp` at 59, 68, 103 and 106. No missing dependencies, sketch warnings or errors.
+
+| Compile only | Flash / 253,952 B | Static SRAM / 8,192 B | Local log under Build/Arduino |
+| --- | ---: | ---: | --- |
+| Preliminary disabled build before interruption and telemetry refinements | 31,496 B | 2,234 B | Sherlock_V4_7_3-20261213-124657-0704202.log |
+| Final disabled default | 31,568 B | 2,234 B | Sherlock_V4_7_3-20261213-125023-0936986.log |
+| Final supervised option | 34,004 B | 2,342 B | Sherlock_V4_7_3-option-20261213-125030.log |
+
+**Source checks.** Compared hardware constants, encoder handlers and odometry, drive and PI including stall handling, IMU calibration and integration, Wire and ToF setup, polling and classification, initial direction scores and loop order against B. No pin, PWM, timer, interrupt or bus changes. The sketch retains B's D30/0x34 and D31/0x35 labels per the [owner record](WIRING.md#installed-tof-sensors). Confirm orientation on the assembly before motion. The older generic instructions and early diagnostics disagree about the side mapping.
+
+**Host logic checks.** [Recovery473.cpp](../Tools/Tests/Recovery473/Recovery473.cpp) includes the actual sketch against inert local headers. MSVC x64 ran both configurations using synthetic 100 ms ticks, ranges, headings, positions and commands. All 13 test groups passed. Coverage included disabled start and PWM, front speed/OOR handling, mirrored 30° to 45° turns, both progress criteria, interrupted backoff, H0/P0 return, obstructed return, failure memory, a short forward probe, rear stop, I2C/invalid/stale readings, pause, timeout, a lost corner before refinement, post-stop freshness and the right tie-break.
+
+- With FL/FC/FR = 520/530/170 mm, clear sides and rear, the next target after H0 − 30° was H0 − 45°. The left angle failure bit was set and the whole-direction failure mask stayed zero.
+- The first clear-return fixture left FR at 380 mm when the 90 mm step required 390 mm. The planner refused the translation. The clear fixture now supplies 500 mm and a separate regression verifies refusal at 380 mm. Review also caught a possible skipped target after corner OOR. The final sketch resumes TURN and the regression passed.
+- To repeat from a Visual Studio Developer PowerShell at the repository root, run the following with the test include directory only for this host build.
+
+```powershell
+foreach ($flag in 0,1) {
+    $exe = Join-Path $env:TEMP "Sherlock-host-$flag.exe"
+    $obj = Join-Path $env:TEMP "Sherlock-host-$flag.obj"
+    cl.exe /nologo /std:c++17 /EHsc /I Tools/Tests/Recovery473 /DSHERLOCK_ENABLE_MOTORS=$flag /Fo"$obj" /Fe"$exe" Tools/Tests/Recovery473/Recovery473.cpp
+    if ($LASTEXITCODE -ne 0) { throw "Host compilation failed" }
+    & $exe
+    if ($LASTEXITCODE -ne 0) { throw "Recovery test failed" }
+}
+```
+
+No upload, serial session or physical activation. The host checks inject pose and do not model wheel dynamics, gyro drift, sensor geometry, AVR execution timing or stopping distance. [Provisional settings and limitations](../Arduino/Movement_Development/README.md#changed-settings-and-limits) require supervised physical validation.
+
+## V4.7.3.1 backoff
+
+**2026-12-13 · Owner observation on V4.7.3.** Both corners initially prevented a turn. Backoff ran from about 27 to 44.5 s despite little movement after 31.5 s, about 3.7 RPM requested and zero measured, with two temporary rear OOR holds. A right 30° turn succeeded. The later FR I2C hold and IMU I2C fault remain separate and unexplained.
+
+**Compile only.** [V4.7.3.1](../Arduino/Movement_Development/Sherlock_V4_7_3_1/Sherlock_V4_7_3_1.ino) SHA-256 `1bff0008de80eec7c82799813643d77c77603c2a0afb0478456698bd1a6ce788`. Existing V4.7.3 at task start and finish was `de4446dbd5575f80251c23e826388a91dd78389edadc2040f62e2f5a0084cca5` with motor default 1. Reviewed the full diff. PI, turn scoring, angles, history, RETRACE, hardware, acquisition and I2C fault logic stayed intact.
+
+Arduino CLI 1.5.1, AVR Boards 1.8.8, AVR GCC 7.3.0, Wire 1.0, Pololu VL53L0X 1.3.1, `arduino:avr:mega:cpu=atmega2560`. Both builds exited 0, each with four unused-parameter warnings in core `new.cpp` only.
+
+| Configuration | Flash | Static SRAM | Log in Build/Arduino |
+| --- | ---: | ---: | --- |
+| Default disabled, project script | 33,062 B | 2,291 B | Sherlock_V4_7_3_1-20261213-132853-9124871.log |
+| Supervised option, CLI compile only | 35,466 B | 2,399 B | Sherlock_V4_7_3_1-option-20261213-132902.log |
+
+**Host simulation.** Ran the MSVC procedure above with [Backoff4731.cpp](../Tools/Tests/Recovery473/Backoff4731.cpp) in place of Recovery473.cpp. Eight groups passed across both flags. Synthetic input starting at 27 s included two rear OOR interruptions, zero progress from 31.5 s and simulated right clearance after the stop. The planner requested +30° at 33.2 s. Intermediate distances and exact hold timings were synthetic. This is not a prediction of floor timing.
+
+Also verified early clearance and post-settle freshness, zero output at the old 3.7 RPM residual, a one-second active no-progress stop, retained travel, distance cutoff, expiry during repeated holds, rear emergency stop and FR hold followed by an IMU fault. All 13 earlier regression groups passed using a temporary copy pointing to the new sketch. No upload or hardware activation. Validate physical braking distance, traction and sensor timing separately.
+
+## V4.7.3.2 rear OOR
+
+**2026-12-13 · Software checks only.** The owner reported intermittent REAR OOR between valid readings around 600–680 mm on the preceding version. [New sketch](../Arduino/Movement_Development/Sherlock_V4_7_3_2/Sherlock_V4_7_3_2.ino) SHA-256 `d1cc17837e4b944874f6d549398b7ad4887b755043c61c250dc63d35b7d36b84`. Local V4.7.3.1 remained `a1e024b2106728993ce3cb1860ba13cebe3066a09796abe938548a3181535450` with motor flag 1. Full diff reviewed. No pin, timer, PI, bus, classifier, scoring, angle, odometry or backoff budget changes.
+
+Arduino CLI 1.5.1, AVR Boards 1.8.8, AVR GCC 7.3.0, Wire 1.0 and Pololu VL53L0X 1.3.1. Both clean builds for `arduino:avr:mega:cpu=atmega2560` exited 0 with four unused-parameter warnings each in AVR core `new.cpp` and zero errors.
+
+| Configuration | Flash | Static SRAM | Local log under Build/Arduino |
+| --- | ---: | ---: | --- |
+| Default disabled, project script | 33,584 B | 2,297 B | Sherlock_V4_7_3_2-20261213-152101-5465528.log |
+| Supervised option, CLI compile only | 35,988 B | 2,405 B | Sherlock_V4_7_3_2-option-20261213-152110.log |
+
+[Rear4732.cpp](../Tools/Tests/Recovery473/Rear4732.cpp) ran against the sketch using the V4.7.3 MSVC host procedure with inert headers and 100 ms synthetic ticks. Eight groups passed across both flags. Covered disabled startup, both branches at 30/45/60°, HOME, opposite turns, intermittent OOR in backoff, reverse retrace, valid 200 mm reverse and 150 mm rotation stops, persistent OOR stopping at 500 ms with valid-return recovery, invalid/stale/I2C holds, forward monitoring and simultaneous side OOR. No upload, serial session or physical activation. Hardware latency, coast, false OOR near obstacles and reliability of the provisional window remain `UNCONFIRMED`.

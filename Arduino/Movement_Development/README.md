@@ -1,5 +1,63 @@
 # Movement development
 
+## V4.7.3.2 rear OOR
+
+[V4.7.3.2](Sherlock_V4_7_3_2/Sherlock_V4_7_3_2.ino) defaults to motors disabled. The preserved local V4.7.3.1 now has its motor flag set to 1. Check the filename and `en` before testing.
+
+Fresh REAR OOR is provisional for starting and continuing a maneuver. Only valid returns enter distance comparisons. The measured thresholds remain 350 mm to start or resume reverse, 200 mm to stop reverse and 150 mm to stop rotation. Raw 8190/8191 may appear in telemetry with status O. Neither represents measured clearance.
+
+`REAR_OOR_LIMIT_MS=500` starts at the first fresh OOR during active translation or rotation. This allows several 60 ms ranging periods and corresponds to about 20 mm at the nominal reverse speed before loop latency and coast. It is a provisional time bound, not a stopping-distance guarantee. The existing 250 ms freshness check still applies to each sample. More OOR samples, stage changes, pauses and holds cannot restart the window. A fresh valid return resets it. On expiry, `HOLD REAR provisional limit` requires a valid return and the usual stability checks. Invalid, stale and communication failures stop motion immediately, including during forward approach.
+
+OOR can occur with an obstacle present. Check actual travel and stopping behavior during supervised validation. See [software checks](../../Documentation/TEST_LOG.md#v4732-rear-oor).
+
+## V4.7.3.1 backoff optimization
+
+[Open V4.7.3.1](Sherlock_V4_7_3_1/Sherlock_V4_7_3_1.ino). This version defaults to motor output disabled. **The local V4.7.3 file now defaults to enabled**, unlike the original disabled build described below. It was left untouched.
+
+Only BACKOFF uses the new controller. Before branch selection, stop as soon as the sweep checks and either eligible turn score permit a turn. During refinement, check the selected branch. At its target heading, check forward clearance instead. Stop and settle before acting on a new six-channel frame. Reuse the existing planner, verification and failure memory. RETRACE keeps its original speed profile.
+
+| New setting | Value | Reason for this provisional choice |
+| --- | --- | --- |
+| BACKOFF_TOL_M | 0.025 m | Stop commanding reverse at about 75 mm of the 100 mm budget. Leave space for control latency and coast and avoid the old slow tail. |
+| BACKOFF_MIN_SPEED | 0.030 m/s | About 8.8 RPM for the recorded wheel radius, above the observed 3.7 RPM stall and below the existing 0.04 m/s chassis cap. Limit differential correction during backoff to maintain the wheel floor. |
+| BACKOFF_GAIN_M | 0.004 m | Require net progress of roughly one nominal 100 ms tick at 4 cm/s before resetting the watchdog. |
+| BACKOFF_STALL_MS | 1000 ms | Allow roughly ten control ticks to demonstrate progress. Count commanded time across interruptions. |
+| BACKOFF_LIMIT_MS | 6000 ms | Bound the adjustment including holds. Nominal full travel takes 2.5 s at 4 cm/s, with room for two one-second stability checks and scheduling. |
+
+Reverse travel accumulates positive increments along the original reverse axis. Forward drift cannot replenish the budget. An interrupted move can resume only for its residual distance with the existing rear restart and side checks. Expiry prohibits further reverse on that adjustment. Invalid readings still require a sensor hold before reassessment. The 45 s encounter limit and IMU fault latch remain active. Review `BACKOFF STOP`, `BACKOFF END travel_mm` and the subsequent decision in the serial log. Physical travel, wheel traction and stopping margin require validation.
+
+## V4.7.3 progressive recovery
+
+Open [Sherlock_V4_7_3.ino](Sherlock_V4_7_3/Sherlock_V4_7_3.ino) in Arduino IDE for Mega 2560. It is a self-contained sketch derived from B with the same Wire and Pololu dependencies. **The V4.7.3 default is stationary.** In the preserved B source at `2f09c32`, the macro defaults to **1**, despite the older build instructions below. Check the source and `en` field for the actual build.
+
+Only for a separately approved, supervised build, set `SHERLOCK_ENABLE_MOTORS` to 1 at the top of the new sketch or via the compiler definition. The startup state remains OFF. At 115200 baud use complete newline-terminated `AUTO`, `PAUSE` or `S`, `RESUME` and `STOP` commands. With output disabled, AUTO cannot start the planner. STOP cancels the encounter. A fault remains latched.
+
+### Decision sequence
+
+1. **APPROACH → PLAN.** Minimum measured FR/FC/FL above 300 mm gives 12 cm/s. Above 250 through 300 mm gives 6 cm/s. At or below 250 mm, stop and save H0 and P0 once. The original fresh-front policy allows partial OOR if another front range is measured. All-front OOR, stale, invalid or communication failures stop forward motion. A short forward probe that encounters another obstruction stays within this encounter.
+2. **PLAN → TURN.** Use B's minimum of corner and corresponding side, excluding exhausted branches. Left must beat a usable right by more than 30 mm to win. Turns require usable front data, measured rear and sides, front and rear above 150 mm and both sides at least 250 mm. The chosen corner must be measured and at least 250 mm to start a branch turn. Check sweep clearance throughout rotation.
+3. **TURN → VERIFY.** Stop within the existing 2° tolerance. Require 500 ms stillness, then 500 ms of verification time and fresh results on all six channels received after settling. If still obstructed, try the next H0-relative target on this branch. With FL/FC/FR of 520/530/170 mm after a left turn, the next target is H0 − 45° if the other clearances permit. A successful turn only starts a forward probe.
+4. **BACKOFF.** If refinement is unsafe or the last angle fails, permit one measured adjustment per branch and one before selection if needed. Keep B's 350 mm reverse start, 200 mm emergency rear stop, nominal 100 mm distance and 4 cm/s cap. Both sides must exceed 150 mm. The nominal reserve is 50 mm. There is no validated stopping model to justify a smaller start threshold. After an interruption, check clearance again and limit the adjustment to the untraveled distance. Reassess the current target without changing H0, P0 or prior failures.
+5. **RETRACE (10) → HOME (11).** Once a branch is exhausted, walk the translation records backward. Align with each recorded heading under sweep checks, then project the remaining distance along that axis using encoder/IMU odometry. Each step is at most 100 mm at up to 4 cm/s. Both sides must measure at least 250 mm. Reverse steps keep the same rear gate. A forward return requires three measured front readings with at least 250 mm plus the planned step and 50 mm reserve. The 250 mm forward stop remains active. Stop on obstruction, excessive lateral error or insufficient distance gain. If off P0, report the offset and attempt H0 only with safe rotation clearance. After H0, stop and reassess with a new frame. Never choose the exhausted side again.
+6. **Completion or stop.** Clear the encounter only after the same forward segment advances at least 200 mm and net displacement from P0 reaches at least 100 mm, or on explicit cancellation. BLOCKED retains history. Both branches exhausted, unsafe remaining options or the 45 s active encounter limit stop the run. The timer now covers moving stages too. Operator pause time is excluded. SENSOR_RECOVERY waits for one second of stable required readings and stillness before reassessing the interrupted stage. A missing measurement cannot by itself exhaust a branch.
+
+### Changed settings and limits
+
+| Setting | V4.7.3 default | Purpose |
+| --- | --- | --- |
+| `SHERLOCK_ENABLE_MOTORS` | 0 | Compiled drive output disabled |
+| `INITIAL_DEG`, `STEP_DEG`, `MAX_DEG` | 30°, 15°, 60° | Absolute offsets per branch from H0 |
+| `ANGLE_COUNT` | 3, derived | Whole increments, at most eight tracked angles per branch |
+| `POSE_TOL_M` | 0.025 m | Waypoint and P0 tolerance, maximum lateral tracking error |
+| `MIN_RETURN_GAIN_M` | 0.010 m | Minimum reduction in residual distance after a completed return step outside tolerance |
+| `MAX_RETURN_STEPS` | 8 | Bounds return alignments and translations before reassessing HOME |
+| `RETURN_MARGIN_MM` | 50 mm | Extra required forward clearance before undoing a reverse |
+| `LEG_CAPACITY` | 11, derived | Two branches × (three angles + adjustment + extra probe) plus one initial adjustment |
+
+The heading row adds `first` (−1 left, +1 right), `try` and `bad` (left/right bit masks for attempted and unsuccessfully verified angles, bits 1/2/4 for 30°/45°/60°), `legs` (outbound translations), `adj` (backoff bits 1 left, 2 right, 4 unselected) and `ret` (return steps). `fail` still reports whole directions. The six-line event queue shares the nonblocking telemetry writer. New messages can be dropped when full.
+
+**Physical limitations.** P0 comes from the latest odometry update, which can lag detection. Wheel slip, yaw drift, coast, sensor mounting and blind spots affect return accuracy. Six beams cannot certify the swept volume of the chassis, arm and drawer. Validate both side labels, swept corners at every angle, stopping margins, offsets, loaded timing, startup and emergency stops before relying on recovery. See [build and software evidence](../../Documentation/TEST_LOG.md#v473-progressive-recovery).
+
 ## V4.7.2-A stationary characterization candidate
 
 [Sherlock_V4_7_2_A.ino](Sherlock_V4_7_2_A/Sherlock_V4_7_2_A.ino) derives from the preserved [V4.7.1 baseline](../Movement_Baseline/Movement_Baseline.ino). It measures six-channel acquisition alongside the MPU6050 and idle encoder/PI updates. A compile-time assertion requires `ENABLE_MOTORS=false`. There is no command input or navigation dispatch. Recovery logic is unchanged and inactive. See [MEGA-003](../../Documentation/TEST_LOG.md#mega-003) for software evidence.

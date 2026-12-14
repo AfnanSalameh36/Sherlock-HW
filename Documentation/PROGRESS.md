@@ -1,10 +1,18 @@
 # Project progress
 
+## V4.7.3.2 rear OOR
+
+The owner observed intermittent rear OOR between 600–680 mm measurements. [V4.7.3.2](../Arduino/Movement_Development/README.md#v4732-rear-oor) permits bounded provisional rear clearance. [Build and host checks](TEST_LOG.md#v4732-rear-oor) passed. Physical behavior during dropouts, actual stopping distance and the separate I2C issue remain `UNCONFIRMED`.
+
+## V4.7.3.1 backoff optimization
+
+The owner reported a prolonged V4.7.3 backoff followed by a successful right turn and a separate I2C fault. The [new candidate](../Arduino/Movement_Development/README.md#v4731-backoff-optimization) defaults to motors disabled. [Software checks](TEST_LOG.md#v4731-backoff) passed. Loaded minimum RPM, coast, early turn clearance and interruption timing remain `UNCONFIRMED`. The I2C fault remains unresolved.
+
 ## Mission and development priorities, 2026-12-13
 
 Recorded the owner's [investigation mission](PROJECT_OVERVIEW.md#investigation-mission) and [navigation memory requirements](PROJECT_OVERVIEW.md#navigation-memory-and-recovery). The movement review is complete. The owner accepted the initial V4.7.2-A stationary pass and approved development of V4.7.2-B.
 
-1. **Local movement and recovery.** Preserve V4.7.1. It initializes four ToFs, uses relative turns, and stores only the most recent failed action in `lastFailed`. It can return to the original blocked heading or retry a failed direction. V4.7.2-B combines six-sensor acquisition with encounter-relative targets, independent branch memory and measured rear clearance. Physical movement and recovery remain `UNCONFIRMED`.
+1. **Local movement and recovery.** Preserve V4.7.1, V4.7.2-A and V4.7.2-B. The owner reports working B drive, encoders, sensing, PI, forward movement and 30° turns. [V4.7.3](../Arduino/Movement_Development/README.md#v473-progressive-recovery) adds progressive verification and measured return steps. Both build options and host checks passed. Physical V4.7.3 recovery remains `UNCONFIRMED`. See [test evidence](TEST_LOG.md#v473-progressive-recovery).
 2. **Navigation and exploration.** Once local movement, sensing, avoidance, and recovery are sufficiently reliable, proceed to Mega–Pi integration. The Pi will manage the map, routes, exploration history, evidence locations, and mission progress. Use RGB perception for camera-assisted navigation without assuming metric stereo depth.
 3. **Investigation workflow.** End-to-end detection, evidence approach, image and location logging with timestamps, simulated object collection, drawer deposit, resumed exploration, hazard assessment, and final reporting remain unverified.
 
@@ -50,7 +58,7 @@ Where only documentation is reported, installation status remains `UNCONFIRMED`.
 
 ## Open integration risks and next steps
 
-- [ ] After separate upload and activation approvals, physically verify V4.7.2-B startup, lateral clearance, recovery maneuvers, sensor interruptions and timing under motor load. Investigate the repeated V4.7.2-A startup banner.
+- [ ] After separate upload and activation approvals, verify V4.7.3 startup, both sweep directions, stopping margins, backtracking accuracy, sensor interruptions and timing under motor load. The earlier B initialization failure and repeated A startup banner remain unexplained.
 - [ ] Resolve the [wiring review](WIRING.md#integration-checks) items. Prioritize mixed-voltage I2C and XSHUT, power capacity, and startup behavior on D13 and the servo driver. Keep Serial1 unavailable while D18 and D19 serve encoders.
 - [ ] Verify the exact A4950 boards, encoder interrupts, PWM and timer use, PCA9685 group addresses, and remaining calibration details. Obtain approval before uploading or activating hardware.
 - [ ] Confirm inter-controller communication and evidence workflow requirements before integration. Track build, software, electrical, and physical results separately.
